@@ -352,7 +352,7 @@ class Render {
 			// The design moment, 88 degrees of the Sun before birth, from its Julian day.
 			$stamp = (int) round( ( (float) $data['designJd'] - 2440587.5 ) * DAY_IN_SECONDS );
 			/* translators: %s = date of the design moment */
-			$design = sprintf( __( 'Design: %s', 'astroway' ), wp_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp ) );
+			$design = sprintf( __( 'Design: %s', 'astroway' ), self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp ) );
 			$meta  .= ' <span class="astroway-card__when"><span aria-hidden="true">·</span>' . esc_html( $design ) . '</span>';
 		}
 		$inner = UI::header(
@@ -1235,7 +1235,7 @@ class Render {
 		$time  = preg_match( '/^\d{2}:\d{2}$/', $time ) ? $time : '';
 		$stamp = strtotime( $date . ' 00:00:00 UTC' );
 		// A calendar day, not an instant: in the site's zone a UTC midnight west of Greenwich is the day before.
-		$shown = false === $stamp ? $date : wp_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp, new \DateTimeZone( 'UTC' ) );
+		$shown = false === $stamp ? $date : self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp, new \DateTimeZone( 'UTC' ) );
 		$shown = '' === $time ? (string) $shown : $shown . ', ' . $time;
 
 		$html = sprintf(
@@ -2013,7 +2013,7 @@ class Render {
 		}
 
 		$first = new \DateTimeImmutable( sprintf( '%04d-%02d-01 12:00:00', $year, $mon ), $zone );
-		$title = wp_date( 'F Y', $first->getTimestamp(), $zone );
+		$title = self::site_date( 'F Y', $first->getTimestamp(), $zone );
 		$inner = UI::header(
 			[
 				'title'     => __( 'Moon calendar', 'astroway' ),
@@ -2060,7 +2060,7 @@ class Render {
 
 		$list = [];
 		foreach ( $phase_on as $day => [ $type, $at ] ) {
-			$list[] = [ $phases[ $type ][0], wp_date( 'j F, H:i', $at->getTimestamp(), $zone ) ];
+			$list[] = [ $phases[ $type ][0], self::site_date( 'j F, H:i', $at->getTimestamp(), $zone ) ];
 		}
 		if ( $list ) {
 			$inner .= UI::section(
@@ -2083,7 +2083,7 @@ class Render {
 			}
 			$next    = $signs[ (int) ( $v['nextSignIndex'] ?? -1 ) ] ?? '';
 			$voids[] = [
-				wp_date( 'j M, H:i', $a->getTimestamp(), $zone ) . "\u{2060}–\u{2060}" . ( $a->format( 'Y-m-d' ) === $b->format( 'Y-m-d' ) ? $b->format( 'H:i' ) : wp_date( 'j M, H:i', $b->getTimestamp(), $zone ) ),
+				self::site_date( 'j M, H:i', $a->getTimestamp(), $zone ) . "\u{2060}–\u{2060}" . ( $a->format( 'Y-m-d' ) === $b->format( 'Y-m-d' ) ? $b->format( 'H:i' ) : self::site_date( 'j M, H:i', $b->getTimestamp(), $zone ) ),
 				'' !== $next ? self::sign_label( $next ) : '',
 			];
 		}
@@ -2131,7 +2131,7 @@ class Render {
 		$paksha = 'krishna' === (string) ( $tithi['paksha'] ?? '' ) ? __( 'Krishna paksha, waning', 'astroway' ) : __( 'Shukla paksha, waxing', 'astroway' );
 
 		$city  = trim( (string) ( $params['city'] ?? '' ) );
-		$shown = preg_match( '/^\d{4}-\d{2}-\d{2}$/', $day ) ? wp_date( (string) get_option( 'date_format', 'Y-m-d' ), (int) strtotime( $day . ' 12:00:00 UTC' ), new \DateTimeZone( 'UTC' ) ) : $day;
+		$shown = preg_match( '/^\d{4}-\d{2}-\d{2}$/', $day ) ? self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), (int) strtotime( $day . ' 12:00:00 UTC' ), new \DateTimeZone( 'UTC' ) ) : $day;
 		$inner = UI::header(
 			[
 				'title'     => __( 'Panchang', 'astroway' ),
@@ -2159,12 +2159,12 @@ class Render {
 		}
 
 		$rows = [
-			[ __( 'Tithi', 'astroway' ), (string) ( $tithi['name'] ?? '' ) . ' · ' . $paksha, $ends( $tithi ) ],
-			[ __( 'Vara', 'astroway' ), (string) ( $vara['name'] ?? '' ) . ( empty( $vara['ruler'] ) ? '' : ' · ' . self::planet_label( (string) $vara['ruler'] ) ), '' ],
+			[ __( 'Tithi', 'astroway' ), self::panchang_name( (string) ( $tithi['name'] ?? '' ) ) . ' · ' . $paksha, $ends( $tithi ) ],
+			[ __( 'Vara', 'astroway' ), self::panchang_name( (string) ( $vara['name'] ?? '' ) ) . ( empty( $vara['ruler'] ) ? '' : ' · ' . self::planet_label( (string) $vara['ruler'] ) ), '' ],
 			/* translators: 1: nakshatra name, 2: pada (quarter) number 1-4 */
 			[ __( 'Nakshatra', 'astroway' ), sprintf( __( '%1$s, pada %2$d', 'astroway' ), self::nakshatra_name( $naks, $lang ), (int) ( $naks['pada'] ?? 0 ) ), $ends( $naks ) ],
-			[ __( 'Yoga', 'astroway' ), (string) ( $yoga['name'] ?? '' ), $ends( $yoga ) ],
-			[ __( 'Karana', 'astroway' ), (string) ( $kar['name'] ?? '' ), $ends( $kar ) ],
+			[ __( 'Yoga', 'astroway' ), self::panchang_name( (string) ( $yoga['name'] ?? '' ) ), $ends( $yoga ) ],
+			[ __( 'Karana', 'astroway' ), self::panchang_name( (string) ( $kar['name'] ?? '' ) ), $ends( $kar ) ],
 		];
 		$inner .= UI::section(
 			__( 'Five limbs of the day', 'astroway' ),
@@ -2235,7 +2235,7 @@ class Render {
 		$head    = [ __( 'Period', 'astroway' ), __( 'For new beginnings', 'astroway' ), __( 'Time', 'astroway' ) ];
 		$city    = trim( (string) ( $params['city'] ?? '' ) );
 		$date    = (string) ( $data['date'] ?? $params['date'] ?? '' );
-		$date    = preg_match( '/^\d{4}-\d{2}-\d{2}$/', $date ) ? wp_date( (string) get_option( 'date_format', 'Y-m-d' ), (int) strtotime( $date . ' 12:00:00 UTC' ), new \DateTimeZone( 'UTC' ) ) : $date;
+		$date    = preg_match( '/^\d{4}-\d{2}-\d{2}$/', $date ) ? self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), (int) strtotime( $date . ' 12:00:00 UTC' ), new \DateTimeZone( 'UTC' ) ) : $date;
 		$inner   = UI::header(
 			[
 				'title'     => __( 'Choghadiya', 'astroway' ),
@@ -2535,7 +2535,7 @@ class Render {
 		}
 		$utc_zone = new \DateTimeZone( 'UTC' );
 		// The zone is always named: a bare 06:34 beside 18:24 UTC reads as the same clock.
-		$shown = wp_date( (string) get_option( 'date_format', 'Y-m-d' ) . ', H:i', $utc, $zone ?? $utc_zone ) . ' '
+		$shown = self::site_date( (string) get_option( 'date_format', 'Y-m-d' ) . ', H:i', $utc, $zone ?? $utc_zone ) . ' '
 			. ( null === $zone ? 'UTC' : self::zone_label( $zone, $utc ) );
 		return sprintf( '<time datetime="%s">%s</time>', esc_attr( gmdate( 'Y-m-d\TH:i:s\Z', $utc ) ), esc_html( (string) $shown ) );
 	}
@@ -2631,7 +2631,7 @@ class Render {
 		usort( $found, static fn( $a, $b ) => $a[3] <=> $b[3] );
 
 		$stamp = strtotime( $day . ' 12:00:00 UTC' );
-		$shown = false === $stamp ? $day : wp_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp, new \DateTimeZone( 'UTC' ) );
+		$shown = false === $stamp ? $day : self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp, new \DateTimeZone( 'UTC' ) );
 		$ring  = static function ( array $bodies, string $whose ): array {
 			$out = [];
 			foreach ( $bodies as $p ) {
@@ -3134,8 +3134,8 @@ class Render {
 					sprintf(
 						/* translators: 1: date the visitor asked for, 2: date of the reading shown instead */
 						__( 'There is no reading for %1$s. This one is from %2$s.', 'astroway' ),
-						wp_date( $format, $asked_time, $utc ),
-						wp_date( $format, $time, $utc )
+						self::site_date( $format, $asked_time, $utc ),
+						self::site_date( $format, $time, $utc )
 					)
 				)
 			);
@@ -3153,7 +3153,7 @@ class Render {
 				sprintf(
 					/* translators: %s = date of the earlier reading */
 					__( 'This reading is from %s; the new one is still being written.', 'astroway' ),
-					wp_date( (string) get_option( 'date_format', 'Y-m-d' ), $time, new \DateTimeZone( 'UTC' ) )
+					self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), $time, new \DateTimeZone( 'UTC' ) )
 				)
 			)
 		);
@@ -3721,8 +3721,8 @@ class Render {
 		$day  = _x( 'M j', 'moon cycle date', 'astroway' );
 		$time = (string) get_option( 'time_format', 'H:i' );
 		$at   = static function ( string $iso, int $stamp, bool $date ) use ( $day, $time ): string {
-			return '<time datetime="' . esc_attr( $iso ) . '">' . ( $date ? '<span class="astroway-nowrap">' . esc_html( (string) wp_date( $day, $stamp ) ) . '</span> ' : '' )
-				. '<span class="astroway-nowrap">' . esc_html( (string) wp_date( $time, $stamp ) ) . '</span></time>';
+			return '<time datetime="' . esc_attr( $iso ) . '">' . ( $date ? '<span class="astroway-nowrap">' . esc_html( self::site_date( $day, $stamp ) ) . '</span> ' : '' )
+				. '<span class="astroway-nowrap">' . esc_html( self::site_date( $time, $stamp ) ) . '</span></time>';
 		};
 		$rows = '';
 		foreach ( $data['voidOfCourse'] as $w ) {
@@ -3801,8 +3801,8 @@ class Render {
 		$rows = '';
 		foreach ( $found as [ $stamp, $iso, $label ] ) {
 			$rows .= '<div class="astroway-facts__item"><dt>' . esc_html( $label ) . '</dt><dd><time datetime="' . esc_attr( $iso ) . '">'
-				. '<span class="astroway-nowrap">' . esc_html( (string) wp_date( $day, $stamp ) ) . '</span> '
-				. '<span class="astroway-facts__sub">' . esc_html( (string) wp_date( $time, $stamp ) ) . '</span></time></dd></div>';
+				. '<span class="astroway-nowrap">' . esc_html( self::site_date( $day, $stamp ) ) . '</span> '
+				. '<span class="astroway-facts__sub">' . esc_html( self::site_date( $time, $stamp ) ) . '</span></time></dd></div>';
 		}
 		$tithi = is_array( $data['tithi'] ?? null ) ? $data['tithi'] : [];
 		if ( is_string( $tithi['name'] ?? null ) && '' !== trim( $tithi['name'] ) ) {
@@ -3812,9 +3812,8 @@ class Render {
 			][ $tithi['paksha'] ?? '' ] ?? '';
 			$number = is_numeric( $tithi['number'] ?? null ) ? (int) $tithi['number'] : 0;
 			$sub    = $number > 0 ? sprintf( /* translators: %d = tithi number, 1 to 30 */ __( '%d of 30', 'astroway' ), $number ) : '';
-			// Sanskrit names, the same in every language, as Vedic calendars print them.
 			// The fortnight on a row of its own: beside the name it ran past a 320px card.
-			$lead = '<div class="astroway-facts__item"><dt>' . esc_html__( 'Tithi', 'astroway' ) . '</dt><dd>' . esc_html( trim( $tithi['name'] ) )
+			$lead = '<div class="astroway-facts__item"><dt>' . esc_html__( 'Tithi', 'astroway' ) . '</dt><dd>' . esc_html( self::panchang_name( $tithi['name'] ) )
 				. ( '' === $sub ? '' : ' <span class="astroway-facts__sub">' . esc_html( $sub ) . '</span>' ) . '</dd></div>';
 			if ( '' !== $paksha ) {
 				$lead .= '<div class="astroway-facts__item"><dt>' . esc_html__( 'Paksha', 'astroway' ) . '</dt><dd>' . esc_html( $paksha ) . '</dd></div>';
@@ -4059,7 +4058,7 @@ class Render {
 
 		$utc = new \DateTimeZone( 'UTC' );
 		// A date never splits between month and day; the line may break only at the dash.
-		$day = static fn( int $m, int $d ): string => str_replace( ' ', "\u{00A0}", (string) wp_date( 'M j', (int) gmmktime( 12, 0, 0, $m, $d, 2001 ), $utc ) );
+		$day = static fn( int $m, int $d ): string => str_replace( ' ', "\u{00A0}", self::site_date( 'M j', (int) gmmktime( 12, 0, 0, $m, $d, 2001 ), $utc ) );
 		return $day( $m1, $d1 ) . "\u{2009}–\u{2009}" . $day( $m2, $d2 );
 	}
 
@@ -4089,7 +4088,7 @@ class Render {
 		}
 		$stamp = strtotime( $date . ' 00:00:00 UTC' );
 		// Read back in UTC: the site's zone showed Nov 23 for Nov 24 on a Central Time site (25.11.2026).
-		$shown = false === $stamp ? $date : wp_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp, new \DateTimeZone( 'UTC' ) );
+		$shown = false === $stamp ? $date : self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp, new \DateTimeZone( 'UTC' ) );
 		return sprintf(
 			'<time class="astroway-card__meta" datetime="%s">%s</time>',
 			esc_attr( $date ),
@@ -5713,7 +5712,7 @@ class Render {
 			return '';
 		}
 		$format = get_option( 'date_format', 'Y-m-d' ) . ' ' . get_option( 'time_format', 'H:i' );
-		return (string) wp_date( (string) $format, $stamp, new \DateTimeZone( '+08:00' ) );
+		return self::site_date( (string) $format, $stamp, new \DateTimeZone( '+08:00' ) );
 	}
 
 	/**
@@ -5838,12 +5837,12 @@ class Render {
 
 	/** A date in the reader's own offset, in the format and language of the site. */
 	private static function sky_date( int $utc, float $offset ): string {
-		return (string) wp_date( (string) get_option( 'date_format', 'Y-m-d' ), $utc, self::sky_zone( $offset ) );
+		return self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), $utc, self::sky_zone( $offset ) );
 	}
 
 	/** A time of day in the reader's own offset. */
 	private static function sky_time( int $utc, float $offset ): string {
-		return (string) wp_date( (string) get_option( 'time_format', 'H:i' ), $utc, self::sky_zone( $offset ) );
+		return self::site_date( (string) get_option( 'time_format', 'H:i' ), $utc, self::sky_zone( $offset ) );
 	}
 
 	/** Date and time together, for a moment that may not be today. */
@@ -6517,7 +6516,7 @@ class Render {
 			return '';
 		}
 		$stamp = strtotime( $m[1] . ' 00:00:00 UTC' );
-		return false === $stamp ? '' : (string) wp_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp, new \DateTimeZone( 'UTC' ) );
+		return false === $stamp ? '' : self::site_date( (string) get_option( 'date_format', 'Y-m-d' ), $stamp, new \DateTimeZone( 'UTC' ) );
 	}
 
 	/**
@@ -6555,6 +6554,90 @@ class Render {
 			'grahan'      => __( 'Grahan dosha', 'astroway' ),
 			'guruChandal' => __( 'Guru Chandal dosha', 'astroway' ),
 		];
+	}
+
+	/**
+	 * A Sanskrit name of the panchang in the script of the page. Languages in Latin letters
+	 * translate it to itself; a name the list does not know is printed as the api sent it.
+	 */
+	private static function panchang_name( string $name ): string {
+		$name = trim( $name );
+		$list = [
+			'Pratipada'   => _x( 'Pratipada', 'panchang', 'astroway' ),
+			'Dvitiya'     => _x( 'Dvitiya', 'panchang', 'astroway' ),
+			'Tritiya'     => _x( 'Tritiya', 'panchang', 'astroway' ),
+			'Chaturthi'   => _x( 'Chaturthi', 'panchang', 'astroway' ),
+			'Panchami'    => _x( 'Panchami', 'panchang', 'astroway' ),
+			'Shashthi'    => _x( 'Shashthi', 'panchang', 'astroway' ),
+			'Saptami'     => _x( 'Saptami', 'panchang', 'astroway' ),
+			'Ashtami'     => _x( 'Ashtami', 'panchang', 'astroway' ),
+			'Navami'      => _x( 'Navami', 'panchang', 'astroway' ),
+			'Dashami'     => _x( 'Dashami', 'panchang', 'astroway' ),
+			'Ekadashi'    => _x( 'Ekadashi', 'panchang', 'astroway' ),
+			'Dvadashi'    => _x( 'Dvadashi', 'panchang', 'astroway' ),
+			'Trayodashi'  => _x( 'Trayodashi', 'panchang', 'astroway' ),
+			'Chaturdashi' => _x( 'Chaturdashi', 'panchang', 'astroway' ),
+			'Purnima'     => _x( 'Purnima', 'panchang', 'astroway' ),
+			'Amavasya'    => _x( 'Amavasya', 'panchang', 'astroway' ),
+			'Ravivara'    => _x( 'Ravivara', 'panchang', 'astroway' ),
+			'Somavara'    => _x( 'Somavara', 'panchang', 'astroway' ),
+			'Mangalvara'  => _x( 'Mangalvara', 'panchang', 'astroway' ),
+			'Budhavara'   => _x( 'Budhavara', 'panchang', 'astroway' ),
+			'Guruvara'    => _x( 'Guruvara', 'panchang', 'astroway' ),
+			'Shukravara'  => _x( 'Shukravara', 'panchang', 'astroway' ),
+			'Shanivara'   => _x( 'Shanivara', 'panchang', 'astroway' ),
+			'Vishkambha'  => _x( 'Vishkambha', 'panchang', 'astroway' ),
+			'Priti'       => _x( 'Priti', 'panchang', 'astroway' ),
+			'Ayushman'    => _x( 'Ayushman', 'panchang', 'astroway' ),
+			'Saubhagya'   => _x( 'Saubhagya', 'panchang', 'astroway' ),
+			'Shobhana'    => _x( 'Shobhana', 'panchang', 'astroway' ),
+			'Atiganda'    => _x( 'Atiganda', 'panchang', 'astroway' ),
+			'Sukarma'     => _x( 'Sukarma', 'panchang', 'astroway' ),
+			'Dhriti'      => _x( 'Dhriti', 'panchang', 'astroway' ),
+			'Shoola'      => _x( 'Shoola', 'panchang', 'astroway' ),
+			'Ganda'       => _x( 'Ganda', 'panchang', 'astroway' ),
+			'Vriddhi'     => _x( 'Vriddhi', 'panchang', 'astroway' ),
+			'Dhruva'      => _x( 'Dhruva', 'panchang', 'astroway' ),
+			'Vyaghata'    => _x( 'Vyaghata', 'panchang', 'astroway' ),
+			'Harshana'    => _x( 'Harshana', 'panchang', 'astroway' ),
+			'Vajra'       => _x( 'Vajra', 'panchang', 'astroway' ),
+			'Siddhi'      => _x( 'Siddhi', 'panchang', 'astroway' ),
+			'Vyatipata'   => _x( 'Vyatipata', 'panchang', 'astroway' ),
+			'Variyana'    => _x( 'Variyana', 'panchang', 'astroway' ),
+			'Parigha'     => _x( 'Parigha', 'panchang', 'astroway' ),
+			'Shiva'       => _x( 'Shiva', 'panchang', 'astroway' ),
+			'Siddha'      => _x( 'Siddha', 'panchang', 'astroway' ),
+			'Sadhya'      => _x( 'Sadhya', 'panchang', 'astroway' ),
+			'Shubha'      => _x( 'Shubha', 'panchang', 'astroway' ),
+			'Shukla'      => _x( 'Shukla', 'panchang', 'astroway' ),
+			'Brahma'      => _x( 'Brahma', 'panchang', 'astroway' ),
+			'Indra'       => _x( 'Indra', 'panchang', 'astroway' ),
+			'Vaidhriti'   => _x( 'Vaidhriti', 'panchang', 'astroway' ),
+			'Bava'        => _x( 'Bava', 'panchang', 'astroway' ),
+			'Balava'      => _x( 'Balava', 'panchang', 'astroway' ),
+			'Kaulava'     => _x( 'Kaulava', 'panchang', 'astroway' ),
+			'Taitila'     => _x( 'Taitila', 'panchang', 'astroway' ),
+			'Garaja'      => _x( 'Garaja', 'panchang', 'astroway' ),
+			'Vanija'      => _x( 'Vanija', 'panchang', 'astroway' ),
+			'Vishti'      => _x( 'Vishti', 'panchang', 'astroway' ),
+			'Kimstughna'  => _x( 'Kimstughna', 'panchang', 'astroway' ),
+			'Shakuni'     => _x( 'Shakuni', 'panchang', 'astroway' ),
+			'Chatushpada' => _x( 'Chatushpada', 'panchang', 'astroway' ),
+			'Naga'        => _x( 'Naga', 'panchang', 'astroway' ),
+		];
+		return $list[ $name ] ?? $name;
+	}
+
+	/**
+	 * Core prints Ukrainian months with a capital letter; after the day they are lowercase.
+	 * The page's other dates stay as core prints them, so no filter on wp_date.
+	 */
+	public static function site_date( string $format, int $stamp, ?\DateTimeZone $zone = null ): string {
+		$out = (string) wp_date( $format, $stamp, $zone );
+		if ( 'uk' !== substr( determine_locale(), 0, 2 ) ) {
+			return $out;
+		}
+		return (string) preg_replace_callback( '/(?<=\d[ \x{00A0}])\p{Lu}(?=\p{Ll})/u', static fn( array $m ): string => mb_strtolower( $m[0] ), $out );
 	}
 
 	/** The nakshatra's name in the page language where the api gives one, its own name otherwise. */

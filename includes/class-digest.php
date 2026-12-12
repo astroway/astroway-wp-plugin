@@ -142,7 +142,7 @@ class Digest {
 			: sprintf(
 				/* translators: %s = a date */
 				__( 'sky notes for %s', 'astroway' ),
-				(string) wp_date( (string) get_option( 'date_format', 'Y-m-d' ), (int) strtotime( $today . 'T12:00:00Z' ), new \DateTimeZone( 'UTC' ) )
+				Render::site_date( (string) get_option( 'date_format', 'Y-m-d' ), (int) strtotime( $today . 'T12:00:00Z' ), new \DateTimeZone( 'UTC' ) )
 			);
 
 		$lines = $events;
@@ -188,7 +188,7 @@ class Digest {
 				if ( false === $stamp || Sky::local_date( $offset, $stamp ) !== $today ) {
 					continue;
 				}
-				$at      = (string) wp_date( (string) get_option( 'time_format', 'H:i' ), $stamp, self::zone( $offset ) );
+				$at      = Render::site_date( (string) get_option( 'time_format', 'H:i' ), $stamp, self::zone( $offset ) );
 				$lines[] = $turning_back
 					? sprintf(
 						/* translators: 1: planet name, 2: a time of day */
@@ -228,8 +228,8 @@ class Digest {
 			$lines[] = sprintf(
 				/* translators: 1: a time of day, 2: a time of day */
 				__( 'The Moon is void of course from %1$s to %2$s.', 'astroway' ),
-				(string) wp_date( $format, $start, self::zone( $offset ) ),
-				(string) wp_date( $format, $end, self::zone( $offset ) )
+				Render::site_date( $format, $start, self::zone( $offset ) ),
+				Render::site_date( $format, $end, self::zone( $offset ) )
 			);
 		}
 		return $lines;
