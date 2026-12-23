@@ -879,7 +879,7 @@ class PublicData {
 
 		if ( 'POST' === $method ) {
 			$args['headers']['Content-Type'] = 'application/json';
-			$args['body']                    = (string) wp_json_encode( $payload );
+			$args['body']                    = (string) wp_json_encode( $payload ? $payload : new \stdClass() );
 			$response                        = wp_remote_post( $base, $args );
 		} else {
 			$response = wp_remote_get( add_query_arg( rawurlencode_deep( array_filter( $payload, static fn( $v ) => null !== $v && false !== $v ) ), $base ), $args );

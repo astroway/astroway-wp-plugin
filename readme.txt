@@ -4,7 +4,7 @@ Tags: astrology, horoscope, human design, natal chart, tarot
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.0.2
+Stable tag: 3.0.3
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -225,6 +225,9 @@ This plugin stores the following on the WordPress site:
 **This plugin does not set any cookies on visitor browsers, does not use third-party tracking, and does not transmit visitor data to anyone other than api.astroway.info and, for the city search, app.astroway.info (see External services above). Tarot card pictures are loaded by the visitor's browser from cdn.astroway.info.**
 
 == Changelog ==
+
+= 3.0.3 =
+* Fix: tarot, lenormand and other cards that send no parameters post an empty object, not an empty list, which the API refused with an error
 
 = 3.0.2 =
 * The panchang prints the names of the tithi, nakshatra, yoga, karana and weekday in the script of the page in Ukrainian, Russian, Hindi, Japanese, Korean, Arabic and Greek, not in Latin letters

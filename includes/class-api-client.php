@@ -126,10 +126,11 @@ class ApiClient {
 				[
 					'timeout' => 10,
 					'headers' => $this->headers( $lang, $site_key ) + [ 'Content-Type' => 'application/json' ],
-					'body'    => (string) wp_json_encode( $params ),
+					// An empty PHP array encodes as [], the api expects an object.
+					'body'    => (string) wp_json_encode( $params ? $params : new \stdClass() ),
 				]
 			);
-			$result   = $this->normalize( $response );
+			$result = $this->normalize( $response );
 		}
 		if ( '' !== $site_key && in_array( (int) ( $result['status'] ?? 0 ), [ 401, 403 ], true ) ) {
 			SiteKey::note( (int) $result['status'], (string) ( $result['data']['error']['code'] ?? '' ), $site_key );
