@@ -1,5 +1,5 @@
 /*
- * Behaviour for the 2.0 cards: tabs, filter chips, table scroll hints.
+ * Behaviour for the 2.0 cards: tabs, filter chips, table scroll hints, sending forms.
  *
  * Enhancement only. The server prints every panel and every row, the CSS
  * draws the tabbed state once the document carries `astroway-js`, and this
@@ -271,6 +271,28 @@
 	function hints( scope ) {
 		each( scope.querySelectorAll( '.astroway-scroll' ), hint );
 	}
+
+	// The answer comes with a page load, and a slow one looks like a dead button:
+	// show it is working and drop a second press, which would be a second paid call.
+	document.addEventListener( 'submit', function ( event ) {
+		var form = event.target;
+		if ( event.defaultPrevented || ! form.matches || ! form.matches( '.astroway-form' ) ) {
+			return;
+		}
+		if ( form.classList.contains( 'is-sending' ) ) {
+			event.preventDefault();
+			return;
+		}
+		form.classList.add( 'is-sending' );
+		form.setAttribute( 'aria-busy', 'true' );
+	} );
+	// Back from the result may restore the page as it was left.
+	window.addEventListener( 'pageshow', function () {
+		each( document.querySelectorAll( '.astroway-form.is-sending' ), function ( form ) {
+			form.classList.remove( 'is-sending' );
+			form.removeAttribute( 'aria-busy' );
+		} );
+	} );
 
 	each( document.querySelectorAll( '.astroway-card .astroway-tabs' ), tabs );
 	each( document.querySelectorAll( '.astroway-card [data-astroway-filter]' ), filter );

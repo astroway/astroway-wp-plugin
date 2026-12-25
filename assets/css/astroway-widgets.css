@@ -3910,6 +3910,36 @@
 	background: color-mix(in oklab, var(--astroway-accent) 86%, currentColor);
 }
 
+/* A sent form: a ring joins the label until the page with the answer loads. */
+.astroway-card .is-sending .astroway-button {
+	cursor: progress;
+	opacity: 0.75;
+}
+
+.astroway-card .is-sending .astroway-button > span::after {
+	content: "";
+	display: inline-block;
+	box-sizing: border-box;
+	inline-size: 1em;
+	block-size: 1em;
+	margin-inline-start: 0.6em;
+	border: 2px solid currentColor;
+	border-inline-end-color: transparent;
+	border-radius: 50%;
+	vertical-align: -0.15em;
+	animation: astroway-sending 0.8s linear infinite;
+}
+
+@keyframes astroway-sending {
+	to { transform: rotate(1turn); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.astroway-card .is-sending .astroway-button > span::after {
+		animation: none;
+	}
+}
+
 .astroway-form__again {
 	margin: 0 0 1.5em;
 }
