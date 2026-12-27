@@ -4,7 +4,7 @@ Tags: astrology, horoscope, human design, natal chart, tarot
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.0.4
+Stable tag: 3.0.5
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -171,7 +171,7 @@ Widgets that have no page-side template yet, and any widget whose data cannot be
 
 = How do I report a bug or request a feature? =
 
-For plugin issues: file an issue at https://github.com/astroway/astroway-wp-plugin/issues. For API or billing questions: contact support via your dashboard at api.astroway.info/dashboard.
+Ask on the [support forum](https://wordpress.org/support/plugin/astroway/); code changes are welcome at https://github.com/astroway/astroway-wp-plugin/issues. For API or billing questions: contact support via your dashboard at api.astroway.info/dashboard.
 
 == Screenshots ==
 
@@ -225,6 +225,10 @@ This plugin stores the following on the WordPress site:
 **This plugin does not set any cookies on visitor browsers, does not use third-party tracking, and does not transmit visitor data to anyone other than api.astroway.info and, for the city search, app.astroway.info (see External services above). Tarot card pictures are loaded by the visitor's browser from cdn.astroway.info.**
 
 == Changelog ==
+
+= 3.0.5 =
+* Links to the support forum and to reviews in the Plugins list, and the Support link in the plugin's sidebar opens the forum
+* The request for a review, shown two weeks after activation, also appears in the Plugins list; closing it still hides it for 90 days, "I already left one" for good
 
 = 3.0.4 =
 * The button of a card's form shows that the answer is on its way, and a second press sends nothing: a slow page no longer looks like a dead button or costs a second request

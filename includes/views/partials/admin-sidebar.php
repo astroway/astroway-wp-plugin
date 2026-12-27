@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 $astroway_dashboard_url = \AstroWay\WPPlugin\Plugin::api_url( '/dashboard', [ 'source' => 'wp_plugin' ] );
 $astroway_docs_url      = \AstroWay\WPPlugin\Plugin::api_url( '/docs/' );
 $astroway_github_url    = 'https://github.com/astroway/astroway-wp-plugin';
-$astroway_support_url   = 'https://astroway.info/support';
+$astroway_support_url   = \AstroWay\WPPlugin\Plugin::SUPPORT_URL;
 $astroway_api_host      = wp_parse_url( ASTROWAY_API_BASE, PHP_URL_HOST );
 ?>
 <aside class="aw-aside">

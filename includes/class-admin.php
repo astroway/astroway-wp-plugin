@@ -30,6 +30,7 @@ class Admin {
 
 		$basename = plugin_basename( ASTROWAY_WP_PLUGIN_FILE );
 		add_filter( 'plugin_action_links_' . $basename, [ __CLASS__, 'plugin_action_links' ] );
+		add_filter( 'plugin_row_meta', [ __CLASS__, 'plugin_row_meta' ], 10, 2 );
 	}
 
 	public static function register_menu(): void {
@@ -235,6 +236,21 @@ class Admin {
 			),
 		];
 		return array_merge( $new_links, $links );
+	}
+
+	/** Support forum and reviews, under the plugin's description in the Plugins list. */
+	public static function plugin_row_meta( $links, $file ): array {
+		$links = (array) $links;
+		if ( plugin_basename( ASTROWAY_WP_PLUGIN_FILE ) !== $file ) {
+			return $links;
+		}
+		foreach ( [
+			Plugin::SUPPORT_URL => __( 'Support', 'astroway' ),
+			Plugin::REVIEW_URL  => __( 'Leave a review', 'astroway' ),
+		] as $url => $label ) {
+			$links[] = sprintf( '<a href="%s" target="_blank" rel="noopener">%s</a>', esc_url( $url ), esc_html( $label ) );
+		}
+		return $links;
 	}
 
 	public static function enqueue_admin_assets( $hook ): void {

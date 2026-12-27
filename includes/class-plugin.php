@@ -439,6 +439,9 @@ class Plugin {
 		wp_enqueue_style( self::STYLE_HANDLE );
 	}
 
+	public const SUPPORT_URL = 'https://wordpress.org/support/plugin/astroway/';
+	public const REVIEW_URL  = 'https://wordpress.org/support/plugin/astroway/reviews/#new-post';
+
 	/** Per-user state of our own notices: when each may come back, or never. */
 	private const NOTICE_STATE_META = 'astroway_notice_state';
 
@@ -585,15 +588,15 @@ class Plugin {
 	}
 
 	/**
-	 * Show a one-time review prompt 14 days after activation. Dismissible per-user.
-	 * Asks for a 5-star review on wp.org; we only ping users with an established
-	 * track record (activated >= 14d ago) so the request matches actual usage.
+	 * Show a review prompt 14 days after activation, on our own screens and the
+	 * Plugins list: most owners set the widgets up once and never open our pages
+	 * again. Closing it hides it for 90 days, "I already left one" for good.
 	 */
 	public static function maybe_review_prompt(): void {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			return;
 		}
-		if ( ! self::is_own_screen() ) {
+		if ( ! self::is_own_screen( true ) ) {
 			return;
 		}
 		if ( self::notice_hidden( 'review' ) ) {
@@ -615,7 +618,7 @@ class Plugin {
 			admin_url( 'admin-ajax.php?action=astroway_review_prompt_done' ),
 			'astroway_review_prompt_done'
 		);
-		$review_url  = 'https://wordpress.org/support/plugin/astroway/reviews/#new-post';
+		$review_url  = self::REVIEW_URL;
 		?>
 		<div class="notice astroway-review-prompt">
 			<?php echo self::notice_close_button( $dismiss_url, esc_html__( 'Hide for now', 'astroway' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built with esc_* above ?>
