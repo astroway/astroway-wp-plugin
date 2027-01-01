@@ -31,9 +31,9 @@ msgid ""
 "Astrology shortcodes & blocks: natal charts, synastry, transits, horoscope, "
 "Tarot, Numerology, Human Design API. Powered by api.astroway.info."
 msgstr ""
-"Shortcode'y i bloki astrologiczne: horoskopy urodzeniowe, synastria, "
-"tranzyty, horoskopy, tarot, numerologia, API Human Design. Dostarczane przez"
-" api.astroway.info."
+"Shortcody i bloki astrologiczne: horoskopy urodzeniowe, synastria, tranzyty,"
+" horoskopy, tarot, numerologia, API Human Design. Dostarczane przez "
+"api.astroway.info."
 
 #. Author of the plugin
 #: astroway-wp-plugin.php includes/builders/class-beaver-module.php:31
@@ -183,7 +183,7 @@ msgstr ""
 
 #: includes/class-admin-extras.php:260
 msgid "This shortcode cannot be tried here."
-msgstr "Tego shortcode nie można tu wypróbować."
+msgstr "Tego shortcodu nie można tu wypróbować."
 
 #: includes/class-admin.php:49 includes/class-admin.php:50
 #: includes/views/admin-api-key.php:18
@@ -210,8 +210,8 @@ msgid ""
 "your server, so it needs a secret key that starts with \"aw_\". Both keys "
 "are on your dashboard at api.astroway.info/dashboard/keys."
 msgstr ""
-"To klucz publikowalny dla przeglądarek (pk_). Wtyczka wywołuje API z twojego"
-" serwera, więc potrzebuje klucza tajnego, który zaczyna się od \"aw_\". Oba "
+"To klucz publiczny dla przeglądarek (pk_). Wtyczka wywołuje API z twojego "
+"serwera, więc potrzebuje klucza prywatnego, który zaczyna się od „aw_”. Oba "
 "klucze znajdziesz w swoim panelu pod adresem "
 "api.astroway.info/dashboard/keys."
 
@@ -286,7 +286,7 @@ msgstr "Wyświetlanie…"
 
 #: includes/class-admin.php:334
 msgid "This shortcode could not be rendered here."
-msgstr "Nie udało się tu wyświetlić tego shortcode."
+msgstr "Nie udało się tu wyświetlić tego shortcodu."
 
 #: includes/class-admin.php:335 includes/class-widget-manifest.php:270
 #: includes/class-widget-manifest.php:415
@@ -326,7 +326,7 @@ msgstr "%1$d z %2$d"
 
 #: includes/class-admin.php:345
 msgid "No shortcode matches."
-msgstr "Brak pasującego shortcode'u."
+msgstr "Brak pasującego shortcodu."
 
 #: includes/class-admin.php:354 includes/class-admin.php:370
 #: includes/class-admin.php:379 includes/class-connect.php:46
@@ -339,9 +339,9 @@ msgid ""
 "requests an hour, and widgets that fall back to a frame use each visitor's "
 "own 30."
 msgstr ""
-"Brak klucza API. Wtyczka działa w trybie anonimowym: ta strona ma limit 300 "
-"żądań na godzinę, a widżety korzystające z ramki wykorzystują po 30 żądań na"
-" każdego odwiedzającego."
+"Brak klucza API. Wtyczka działa w trybie anonimowym: ta witryna ma limit 300"
+" żądań na godzinę, a widżety wyświetlane zastępczo w ramce korzystają z "
+"limitu 30 żądań każdego odwiedzającego."
 
 #: includes/class-admin.php:404
 msgid ""
@@ -363,13 +363,12 @@ msgstr "Wymagany klucz API."
 
 #: includes/class-admin.php:454
 msgid "Enter a valid domain (e.g. example.com)."
-msgstr "Wprowadź poprawną nazwę domeny (np. example.com)."
+msgstr "Wpisz poprawną nazwę domeny (np. example.com)."
 
 #: includes/class-admin.php:491
 msgid "Domain change failed. Use the dashboard link below."
 msgstr ""
-"Nie udało się zmienić domeny. Skorzystaj z poniższego linku do panelu "
-"sterowania."
+"Nie udało się zmienić domeny. Skorzystaj z poniższego odnośnika do panelu."
 
 #: includes/class-atlas.php:143
 msgid "City lookup is busy, try again in a moment."
@@ -393,7 +392,7 @@ msgid ""
 "This connection link has expired or was opened in another browser. Start "
 "again from this page."
 msgstr ""
-"Ten link do połączenia wygasł lub został otwarty w innej przeglądarce. "
+"Ten odnośnik do połączenia wygasł lub został otwarty w innej przeglądarce. "
 "Zacznij od nowa na tej stronie."
 
 #: includes/class-connect.php:173
@@ -512,13 +511,13 @@ msgid ""
 "api.astroway.info; nothing about the visitor is sent with them, and the "
 "reading is kept on this site for a day so that the same spread is read once."
 msgstr ""
-"Karty tarota z obrazami wczytują te obrazy w przeglądarce odwiedzającego z "
-"cdn.astroway.info, który dlatego otrzymuje adres IP odwiedzającego, jak przy"
-" każdym obrazie z innej witryny. Gdy rozkład prosi o interpretację, "
-"wylosowane karty i język strony są wysyłane z serwera tej witryny do "
-"api.astroway.info; nic o odwiedzającym nie jest z nimi wysyłane, a "
+"Karty tarota z obrazkami wczytują te obrazki w przeglądarce odwiedzającego z"
+" cdn.astroway.info, który przez to otrzymuje adres IP odwiedzającego, jak "
+"przy każdym obrazku z innej witryny. Gdy pobierana jest interpretacja "
+"rozkładu, wylosowane karty i język strony są wysyłane z serwera tej witryny "
+"do api.astroway.info; nie są z nimi wysyłane żadne dane o odwiedzającym, a "
 "interpretacja jest przechowywana w tej witrynie przez dobę, aby ten sam "
-"rozkład był interpretowany raz."
+"rozkład był interpretowany tylko raz."
 
 #: includes/class-form.php:119
 msgid ""
@@ -527,7 +526,7 @@ msgid ""
 " has no site key. The shortcode with the birth data written in still works. "
 "Only administrators see this note."
 msgstr ""
-"Odwiedzający nie widzą tego kalkulatora: działa on na kluczu witryny, aby "
+"Odwiedzający nie widzą tego kalkulatora: korzysta on z klucza witryny, aby "
 "ich horoskopy nigdy nie zużywały twoich kredytów, a witryna połączona z "
 "kontem AstroWay nie ma klucza witryny. Shortcode z wpisanymi danymi "
 "urodzenia nadal działa. Tę informację widzą tylko administratorzy."
@@ -539,7 +538,7 @@ msgstr "Ten formularz działa tylko w witrynie, w której się znajduje."
 
 #: includes/class-form.php:191
 msgid "Enter the full name at birth."
-msgstr "Podaj pełne imię i nazwisko z urodzenia."
+msgstr "Podaj pełne imię i nazwisko nadane przy urodzeniu."
 
 #: includes/class-form.php:194 includes/class-form.php:498
 msgid "Enter the date of birth."
@@ -547,12 +546,14 @@ msgstr "Podaj datę urodzenia."
 
 #: includes/class-form.php:196 includes/class-form.php:500
 msgid "Enter a date between 1800 and today."
-msgstr "Podaj datę między rokiem 1800 a dzisiaj."
+msgstr "Podaj datę od 1800 roku do dziś."
 
 #: includes/class-form.php:203 includes/class-form.php:364
 msgid ""
 "Too many calculations from here in a short time. Try again in a few minutes."
-msgstr "Za dużo obliczeń stąd w krótkim czasie. Spróbuj za kilka minut."
+msgstr ""
+"Zbyt wiele obliczeń z tego połączenia w krótkim czasie. Spróbuj ponownie za "
+"kilka minut."
 
 #: includes/class-form.php:235
 msgid "Your numerology chart"
@@ -560,7 +561,7 @@ msgstr "Twój profil numerologiczny"
 
 #: includes/class-form.php:242
 msgid "Full name at birth"
-msgstr "Pełne imię i nazwisko z urodzenia"
+msgstr "Pełne imię i nazwisko nadane przy urodzeniu"
 
 #: includes/class-form.php:254 includes/class-form.php:662
 msgid "Date of birth"
@@ -577,15 +578,17 @@ msgstr "Oblicz"
 
 #: includes/class-form.php:285
 msgid "Too many draws from here in a short time. Try again in a few minutes."
-msgstr "Za dużo losowań stąd w krótkim czasie. Spróbuj za kilka minut."
+msgstr ""
+"Zbyt wiele losowań z tego połączenia w krótkim czasie. Spróbuj ponownie za "
+"kilka minut."
 
 #: includes/class-form.php:287
 msgid "The cards are busy right now. Try again later."
-msgstr "Karty są teraz zajęte. Spróbuj później."
+msgstr "Losowanie kart jest teraz przeciążone. Spróbuj później."
 
 #: includes/class-form.php:304
 msgid "The new draw did not come back. Try again in a moment."
-msgstr "Nowy rozkład nie wrócił. Spróbuj ponownie za chwilę."
+msgstr "Nie udało się pobrać nowego rozkładu. Spróbuj ponownie za chwilę."
 
 #: includes/class-form.php:312
 msgid "Back to the spread of the day"
@@ -597,7 +600,7 @@ msgstr "Losuj ponownie"
 
 #: includes/class-form.php:367
 msgid "The calculator is busy right now. Try again later."
-msgstr "Kalkulator jest teraz zajęty. Spróbuj później."
+msgstr "Kalkulator jest teraz przeciążony. Spróbuj później."
 
 #: includes/class-form.php:477
 msgid ""
@@ -615,7 +618,7 @@ msgstr ""
 
 #: includes/class-form.php:481
 msgid "The calculation did not come back. Try again in a moment."
-msgstr "Obliczenie nie wróciło. Spróbuj ponownie za chwilę."
+msgstr "Nie udało się pobrać wyniku obliczenia. Spróbuj ponownie za chwilę."
 
 #: includes/class-form.php:491
 msgid "Calculate another"
@@ -641,11 +644,11 @@ msgstr "Podaj godzinę urodzenia albo zaznacz, że jest nieznana."
 
 #: includes/class-form.php:513
 msgid "Latitude runs from -90 to 90."
-msgstr "Szerokość od -90 do 90."
+msgstr "Szerokość geograficzna: od -90 do 90."
 
 #: includes/class-form.php:516
 msgid "Longitude runs from -180 to 180."
-msgstr "Długość od -180 do 180."
+msgstr "Długość geograficzna: od -180 do 180."
 
 #: includes/class-form.php:519
 msgid "Enter the city of birth."
@@ -766,7 +769,7 @@ msgstr "Wpisz współrzędne zamiast miasta"
 
 #: includes/class-form.php:715
 msgid "Latitude"
-msgstr "Szerokość"
+msgstr "Szerokość geograficzna"
 
 #: includes/class-form.php:718
 msgid "North positive, e.g. 50.45"
@@ -774,7 +777,7 @@ msgstr "Północ na plus, np. 50.45"
 
 #: includes/class-form.php:725
 msgid "Longitude"
-msgstr "Długość"
+msgstr "Długość geograficzna"
 
 #: includes/class-form.php:728
 msgid "East positive, e.g. 30.52"
@@ -882,11 +885,10 @@ msgid ""
 " or delete them as you like. Running this again only adds pages that are "
 "missing."
 msgstr ""
-"Tworzy stronę główną horoskopów i stronę dla każdego z dwunastu znaków z "
-"bloków AstroWay. Tekst jest generowany przez Twój serwer bezpośrednio na "
-"stronie, więc wyszukiwarki go indeksują. Potem to zwykłe strony: edytuj je, "
-"przenoś lub usuwaj, jak chcesz. Ponowne uruchomienie dodaje tylko brakujące "
-"strony."
+"Tworzy stronę zbiorczą horoskopów i stronę dla każdego z dwunastu znaków z "
+"bloków AstroWay. Tekst jest wstawiany do strony przez twój serwer, więc "
+"wyszukiwarki go indeksują. Potem to zwykłe strony: edytuj je, przenoś lub "
+"usuwaj, jak chcesz. Ponowne uruchomienie dodaje tylko brakujące strony."
 
 #. translators: %d: number of pages created
 #: includes/class-page-builder.php:86
@@ -903,7 +905,7 @@ msgstr "Już utworzone"
 
 #: includes/class-page-builder.php:109
 msgid "Hub page title"
-msgstr "Tytuł strony głównej"
+msgstr "Tytuł strony zbiorczej"
 
 #: includes/class-page-builder.php:110 includes/class-page-builder.php:151
 msgid "Horoscopes"
@@ -919,7 +921,7 @@ msgstr "Układ"
 
 #: includes/class-page-builder.php:123
 msgid "Tabs (all text stays in the page)"
-msgstr "Karty (cały tekst zostaje na stronie)"
+msgstr "Zakładki (cały tekst zostaje na stronie)"
 
 #: includes/class-page-builder.php:124 assets/js/astroway-blocks-editor.js:262
 msgid "One after another"
@@ -967,10 +969,10 @@ msgid ""
 "fall back to a frame draw on each visitor's own 30. For higher limits and "
 "Pro features, get a free API key."
 msgstr ""
-"Shortcode'y działają bez klucza API. Widżety, które serwer wstawia do "
-"strony, korzystają z limitu witryny wynoszącego 300 żądań na godzinę; "
-"widżety w ramkach korzystają z limitu 30 żądań każdego odwiedzającego. Aby "
-"mieć wyższe limity i funkcje Pro, pobierz darmowy klucz API."
+"Shortcody działają bez klucza API. Widżety, które serwer wstawia do strony, "
+"korzystają z limitu witryny wynoszącego 300 żądań na godzinę; widżety w "
+"ramkach korzystają z limitu 30 żądań każdego odwiedzającego. Aby mieć wyższe"
+" limity i funkcje Pro, pobierz bezpłatny klucz API."
 
 #: includes/class-plugin.php:567 includes/class-plugin.php:703
 #: includes/views/partials/admin-hero.php:55
@@ -990,9 +992,8 @@ msgid ""
 "A short review on wordpress.org helps other site owners discover the plugin,"
 " and tells us what to build next."
 msgstr ""
-"Krótka recenzja na stronie wordpress.org pomaga innym właścicielom stron "
-"internetowych odkryć tę wtyczkę, a nam wskazuje, nad czym powinniśmy "
-"pracować w przyszłości."
+"Krótka recenzja na wordpress.org pomaga innym właścicielom witryn odkryć tę "
+"wtyczkę, a nam podpowiada, nad czym pracować dalej."
 
 #: includes/class-plugin.php:644
 msgid "Leave a review"
@@ -1000,7 +1001,7 @@ msgstr "Napisz recenzję"
 
 #: includes/class-plugin.php:647
 msgid "I already left one"
-msgstr "Opinia już dodana"
+msgstr "Recenzja już dodana"
 
 #: includes/class-plugin.php:701
 msgid "This server has used up its anonymous AstroWay quota:"
@@ -1014,12 +1015,12 @@ msgid ""
 "server will fail. Add a free API key to lift the limit and get 10,000 "
 "credits/month plus 60 req/min."
 msgstr ""
-"W darmowym planie ta witryna ma limit 300 żądań na godzinę. Do odnowienia "
+"w bezpłatnym planie ta witryna ma limit 300 żądań na godzinę. Do odnowienia "
 "limitu widżety, które byłyby wstawione do strony, wyświetlają się w ramce "
-"ładowanej przez przeglądarkę odwiedzającego, a wywołania podglądu i panelu "
-"administracyjnego z tego serwera kończą się błędem. Dodaj darmowy klucz API,"
-" aby znieść limit i otrzymać 10 000 kredytów miesięcznie oraz 60 żądań na "
-"minutę."
+"wczytywanej przez przeglądarkę odwiedzającego, a wywołania podglądu i panelu"
+" administracyjnego z tego serwera kończą się błędem. Dodaj bezpłatny klucz "
+"API, aby znieść limit i otrzymać 10 000 kredytów miesięcznie oraz 60 żądań "
+"na minutę."
 
 #: includes/class-plugin.php:726
 msgid ""
@@ -1042,7 +1043,7 @@ msgid ""
 " one IP address), so visitors on that connection see nothing here until the "
 "hour resets. Only administrators see this note."
 msgstr ""
-"Ten widżet osiągnął darmowy limit dla jednego odwiedzającego (%d żądań na "
+"Ten widżet osiągnął bezpłatny limit dla jednego odwiedzającego (%d żądań na "
 "godzinę z jednego adresu IP), więc odwiedzający z tego połączenia nic tu nie"
 " widzą, dopóki limit się nie odnowi. Tę informację widzą tylko "
 "administratorzy."
@@ -1062,8 +1063,8 @@ msgid ""
 "this note."
 msgstr ""
 "Ten widżet osiągnął bezpłatny limit na jednego odwiedzającego, więc "
-"odwiedzający z tego połączenia nic tu nie widzą, dopóki godzina się nie "
-"zresetuje. Tę informację widzą tylko administratorzy."
+"odwiedzający z tego połączenia nic tu nie widzą, dopóki limit się nie "
+"odnowi. Tę informację widzą tylko administratorzy."
 
 #: includes/class-public-client.php:171
 msgid "Natal chart wheel"
@@ -1083,7 +1084,7 @@ msgstr "Codzienna karta tarota"
 
 #: includes/class-public-client.php:176
 msgid "Vedic kundli chart"
-msgstr "Wykres kundli (wedyjski)"
+msgstr "Wedyjski wykres kundli"
 
 #: includes/class-public-client.php:177
 msgid "Transit sky snapshot"
@@ -1121,7 +1122,7 @@ msgid ""
 "The %s widget could not be loaded just now. Only administrators see this "
 "note."
 msgstr ""
-"Widżet %s nie mógł zostać teraz załadowany. Tę informację widzą tylko "
+"Nie udało się teraz wczytać widżetu %s. Tę informację widzą tylko "
 "administratorzy."
 
 #: includes/class-render.php:247
@@ -1391,7 +1392,7 @@ msgstr "Kanały integracji"
 #: includes/class-render.php:849
 #, php-format
 msgid "%1$d-%2$d, %3$s to %4$s"
-msgstr "%1$d-%2$d, od %3$s do %4$s"
+msgstr "%1$d-%2$d, %3$s – %4$s"
 
 #: includes/class-render.php:869
 msgid "Generator"
@@ -1669,11 +1670,11 @@ msgstr "Modalność: %s"
 
 #: includes/class-render.php:1309
 msgid "Day chart"
-msgstr "Horoskop dzienny"
+msgstr "Urodzenie dzienne"
 
 #: includes/class-render.php:1311
 msgid "Night chart"
-msgstr "Horoskop nocny"
+msgstr "Urodzenie nocne"
 
 #. translators: %d = number of aspects
 #: includes/class-render.php:1318 includes/class-render.php:5095
@@ -1719,7 +1720,9 @@ msgstr "Cztery planety w dwóch opozycjach, każda w kwadraturze do sąsiedniej.
 
 #: includes/class-render.php:1362
 msgid "Two planets in opposition, both square to a third, the apex."
-msgstr "Dwie planety w opozycji, obie w kwadraturze do trzeciej, wierzchołka."
+msgstr ""
+"Dwie planety w opozycji, obie w kwadraturze do trzeciej, która jest "
+"wierzchołkiem."
 
 #: includes/class-render.php:1363
 msgid "Three planets a trine apart, closing a triangle."
@@ -1727,7 +1730,9 @@ msgstr "Trzy planety w odległości trygonu, zamykające trójkąt."
 
 #: includes/class-render.php:1364
 msgid "Two planets in sextile, both quincunx to a third, the apex."
-msgstr "Dwie planety w sekstylu, obie w kwinkunksie do trzeciej, wierzchołka."
+msgstr ""
+"Dwie planety w sekstylu, obie w kwinkunksie do trzeciej, która jest "
+"wierzchołkiem."
 
 #. translators: %s = planet name, the apex of a chart pattern
 #: includes/class-render.php:1374
@@ -1949,9 +1954,9 @@ msgid ""
 " 18 points is the traditional minimum, 24 and above is good, 32 and above "
 "excellent."
 msgstr ""
-"Metoda czyta pierwszy horoskop jako horoskop mężczyzny, a drugi jako "
-"horoskop kobiety. 18 punktów to tradycyjne minimum, od 24 dobrze, od 32 "
-"doskonale."
+"Metoda traktuje pierwszy horoskop jako horoskop mężczyzny, a drugi jako "
+"horoskop kobiety. 18 punktów to tradycyjne minimum, od 24 wynik jest dobry, "
+"od 32 doskonały."
 
 #: includes/class-render.php:1775
 msgid "First phase"
@@ -2037,19 +2042,19 @@ msgstr "słaba"
 #: includes/class-render.php:1835
 #, php-format
 msgid "%d from the Lagna"
-msgstr "%d. od Lagny"
+msgstr "%d. dom od Lagny"
 
 #. translators: %d = house number counted from the Moon
 #: includes/class-render.php:1837
 #, php-format
 msgid "%d from the Moon"
-msgstr "%d. od Księżyca"
+msgstr "%d. dom od Księżyca"
 
 #. translators: %d = house number counted from Venus
 #: includes/class-render.php:1839
 #, php-format
 msgid "%d from Venus"
-msgstr "%d. od Wenus"
+msgstr "%d. dom od Wenus"
 
 #: includes/class-render.php:1852
 msgid ""
@@ -2134,8 +2139,8 @@ msgid ""
 "Classical rules of the Parashara school, read in the sidereal zodiac. A "
 "dosha is one factor of a chart, never a verdict on its own."
 msgstr ""
-"Klasyczne zasady szkoły Paraśary w zodiaku syderycznym. Dosza to jeden "
-"czynnik horoskopu, nigdy sama w sobie wyrok."
+"Klasyczne zasady szkoły Paraśary w zodiaku syderycznym. Dosza to tylko jeden"
+" z czynników horoskopu i sama w sobie nigdy nie jest wyrokiem."
 
 #: includes/class-render.php:1896
 msgid "Life stone"
@@ -2147,7 +2152,7 @@ msgstr "Kamień szczęścia"
 
 #: includes/class-render.php:1898
 msgid "Benefic stone"
-msgstr "Kamień wspierający"
+msgstr "Kamień dobroczynny"
 
 #. translators: %s = sign name
 #: includes/class-render.php:1904
@@ -2258,7 +2263,7 @@ msgstr "Od i do"
 
 #: includes/class-render.php:2095
 msgid "Then enters"
-msgstr "Następnie wchodzi do"
+msgstr "Następnie wchodzi w znak"
 
 #. translators: %s: the site's time zone, such as Europe/Kyiv
 #: includes/class-render.php:2102
@@ -2276,11 +2281,11 @@ msgstr "%s, następny dzień"
 
 #: includes/class-render.php:2131
 msgid "Krishna paksha, waning"
-msgstr "Krishna paksha, malejący"
+msgstr "Kryszna paksza, ubywający"
 
 #: includes/class-render.php:2131
 msgid "Shukla paksha, waxing"
-msgstr "Shukla paksha, rosnący"
+msgstr "Śukla paksza, przybywający"
 
 #: includes/class-render.php:2137 includes/class-widget-manifest.php:344
 msgid "Panchang"
@@ -2313,7 +2318,7 @@ msgstr "Vara"
 #. translators: 1: nakshatra name, 2: pada (quarter) number 1-4
 #: includes/class-render.php:2165
 msgid "Nakshatra"
-msgstr "Nakshatra"
+msgstr "Nakszatra"
 
 #. translators: 1: nakshatra name, 2: pada (quarter) number 1-4
 #: includes/class-render.php:2165
@@ -2323,7 +2328,7 @@ msgstr "%1$s, pada %2$d"
 
 #: includes/class-render.php:2166
 msgid "Yoga"
-msgstr "Yoga"
+msgstr "Joga"
 
 #: includes/class-render.php:2167
 msgid "Karana"
@@ -2377,7 +2382,7 @@ msgstr "Okna czasowe"
 
 #: includes/class-render.php:2198
 msgid "Window"
-msgstr "Okno"
+msgstr "Okno czasowe"
 
 #: includes/class-render.php:2198 includes/class-render.php:2235
 msgid "For new beginnings"
@@ -2608,7 +2613,7 @@ msgstr "Człowiek"
 
 #: includes/class-render.php:2384
 msgid "Wild"
-msgstr "Dziki"
+msgstr "Dzikie zwierzę"
 
 #: includes/class-render.php:2385
 msgid "Insect"
@@ -2710,7 +2715,7 @@ msgid ""
 " see this note."
 msgstr ""
 "Horoskop Davisona dla tych dwóch miejsc nie jest jeszcze rysowany: punkt "
-"środkowy zwrócony przez api leży po złej stronie 180. południka. Tę "
+"środkowy zwrócony przez API leży po złej stronie 180. południka. Tę "
 "informację widzą tylko administratorzy."
 
 #: includes/class-render.php:2432
@@ -2732,8 +2737,8 @@ msgid ""
 "Davison chart: one chart cast for the midpoint between two births in time "
 "and place."
 msgstr ""
-"Horoskop Davisona: jeden horoskop postawiony na punkt środkowy między dwoma "
-"urodzeniami w czasie i miejscu."
+"Horoskop Davisona: jeden horoskop obliczony dla punktu środkowego w czasie i"
+" przestrzeni między dwoma urodzeniami."
 
 #. translators: 1: planet, 2: person's name, 3: its position, e.g. "Leo
 #. 24°22'"
@@ -2819,11 +2824,11 @@ msgstr "Sierp przybywający"
 
 #: includes/class-render.php:3031
 msgid "Waxing Gibbous"
-msgstr "Przybywający garbaty"
+msgstr "Księżyc garbaty przybywający"
 
 #: includes/class-render.php:3033
 msgid "Waning Gibbous"
-msgstr "Ubywający garbaty"
+msgstr "Księżyc garbaty ubywający"
 
 #: includes/class-render.php:3035
 msgid "Waning Crescent"
@@ -2909,20 +2914,20 @@ msgstr "sekstyl"
 #: includes/class-render.php:3136
 #, php-format
 msgid "There is no reading for %1$s. This one is from %2$s."
-msgstr "Nie ma odczytu na %1$s. Ten jest z dnia %2$s."
+msgstr "Nie ma interpretacji na %1$s. Ta jest z dnia %2$s."
 
 #: includes/class-render.php:3146
 msgid ""
 "The reading in this language is not ready yet, so it is shown in English."
 msgstr ""
-"Odczyt w tym języku nie jest jeszcze gotowy, dlatego wyświetlamy go po "
-"angielsku."
+"Interpretacja w tym języku nie jest jeszcze gotowa, dlatego wyświetlamy ją "
+"po angielsku."
 
 #. translators: %s = date of the earlier reading
 #: includes/class-render.php:3155
 #, php-format
 msgid "This reading is from %s; the new one is still being written."
-msgstr "Ten odczyt jest z dnia %s; nowy jest jeszcze pisany."
+msgstr "Ta interpretacja jest z dnia %s; nowa jeszcze powstaje."
 
 #: includes/class-render.php:3178
 msgid "Horoscope"
@@ -3252,7 +3257,7 @@ msgstr "Rak"
 #: includes/views/admin-settings.php:326
 #: assets/js/astroway-blocks-editor.js:22
 msgid "Leo"
-msgstr "Leo"
+msgstr "Lew"
 
 #: includes/class-render.php:4072 includes/class-widget-manifest.php:48
 #: includes/views/admin-settings.php:335
@@ -3298,8 +3303,8 @@ msgid ""
 "%s needs an API key: this site asks for its own automatically, or paste "
 "yours in AstroWay, API Key. Only administrators see this note."
 msgstr ""
-"%s potrzebuje klucza API: witryna sama prosi o własny, albo wklej swój w "
-"AstroWay, API Key. Tę informację widzą tylko administratorzy."
+"%s potrzebuje klucza API: witryna sama prosi o własny, możesz też wkleić "
+"swój w AstroWay, Klucz API. Tę informację widzą tylko administratorzy."
 
 #: includes/class-render.php:4337 includes/class-render.php:4416
 #: includes/class-render.php:4470 includes/class-render.php:6344
@@ -3355,13 +3360,13 @@ msgstr "Planety na niebie"
 #: includes/class-render.php:4449
 #, php-format
 msgid "Turns direct at %s"
-msgstr "Wraca do ruchu prostego w %s"
+msgstr "Wraca do ruchu prostego: %s"
 
 #. translators: %s = sign and degree, such as Scorpio 8°29'
 #: includes/class-render.php:4451
 #, php-format
 msgid "Turns retrograde at %s"
-msgstr "Rozpoczyna retrogradację w %s"
+msgstr "Rozpoczyna retrogradację: %s"
 
 #. translators: %s = date
 #: includes/class-render.php:4477
@@ -3395,7 +3400,7 @@ msgstr "Cień od %s"
 
 #: includes/class-render.php:4515
 msgid "Nothing is retrograde right now."
-msgstr "Nic nie jest teraz w retrogradacji."
+msgstr "Żadna planeta nie jest teraz w retrogradacji."
 
 #: includes/class-render.php:4524 includes/class-widget-manifest.php:483
 msgid "Retrograde planets"
@@ -3447,7 +3452,7 @@ msgstr "Władcą dnia jest %s."
 #: includes/class-render.php:4714
 #, php-format
 msgid "The hour of %1$s runs until %2$s."
-msgstr "Godzina %1$s trwa do %2$s."
+msgstr "Godzina planetarna: %1$s, trwa do %2$s."
 
 #: includes/class-render.php:4722 includes/class-render.php:4760
 #: includes/class-widget-manifest.php:525
@@ -3538,7 +3543,7 @@ msgstr "Namiętność"
 
 #: includes/class-render.php:4927 includes/class-render.php:5116
 msgid "Commitment"
-msgstr "Zobowiązanie"
+msgstr "Zaangażowanie"
 
 #: includes/class-render.php:4942
 msgid "no aspects"
@@ -3618,15 +3623,15 @@ msgstr "Czułość i gust macie wspólne."
 
 #: includes/class-render.php:5123
 msgid "Desire and drive meet in the middle."
-msgstr "Pragnienie i energia spotykają się pośrodku."
+msgstr "Pożądanie i energia działania idą w parze."
 
 #: includes/class-render.php:5124
 msgid "Promises hold and plans last."
-msgstr "Obietnice trzymają się, a plany trwają."
+msgstr "Dotrzymujecie obietnic, a wasze plany są trwałe."
 
 #: includes/class-render.php:5127
 msgid "Leave each other room to be different."
-msgstr "Zostawiajcie sobie miejsce na bycie różnymi."
+msgstr "Dajcie sobie nawzajem przestrzeń, by się różnić."
 
 #: includes/class-render.php:5128
 msgid "Say what you feel rather than expect it to be guessed."
@@ -3634,7 +3639,9 @@ msgstr "Mówcie, co czujecie, zamiast liczyć, że ktoś zgadnie."
 
 #: includes/class-render.php:5129
 msgid "Check what was heard, not only what was said."
-msgstr "Sprawdzajcie, co zostało usłyszane, nie tylko powiedziane."
+msgstr ""
+"Upewniajcie się, co druga osoba usłyszała, a nie tylko co zostało "
+"powiedziane."
 
 #: includes/class-render.php:5130
 msgid "Show care in the way the other one receives it."
@@ -3715,7 +3722,7 @@ msgstr "Mieszane"
 
 #: includes/class-render.php:5308
 msgid "Challenging"
-msgstr "Trudne"
+msgstr "Napięte"
 
 #: includes/class-render.php:5341 includes/class-render.php:5396
 #: includes/class-widget-manifest.php:509
@@ -3734,9 +3741,9 @@ msgid ""
 "harmonious, challenging or unrelated. It is a relation of signs, not a "
 "score; for two people, their charts say far more."
 msgstr ""
-"Jak każda para znaków stoi w zodiaku: klasyczna relacja, harmonijna, napięta"
-" lub żadna. To relacja znaków, nie ocena; o dwojgu ludziach ich horoskopy "
-"powiedzą znacznie więcej."
+"Relacja każdej pary znaków w zodiaku w ujęciu klasycznym: harmonijna, "
+"napięta lub żadna. To relacja znaków, nie ocena; o dwojgu ludziach znacznie "
+"więcej powiedzą ich horoskopy."
 
 #. translators: 1: zodiac sign, 2: zodiac sign, 3: how they relate, e.g.
 #. "trine"
@@ -3775,7 +3782,8 @@ msgstr "Przeciwległe znaki: przyciąganie i napięcie naraz."
 
 #: includes/class-render.php:5453
 msgid "One or five signs apart: classically they do not see each other."
-msgstr "Jeden lub pięć znaków od siebie: klasycznie nie widzą się nawzajem."
+msgstr ""
+"Jeden lub pięć znaków od siebie: w ujęciu klasycznym nie widzą się nawzajem."
 
 #. translators: 1: the year's element, such as Metal, 2: the animal, such as
 #. Horse, 3: the year
@@ -3957,9 +3965,8 @@ msgid ""
 "The list of all nine mahadashas could not be loaded just now; the card shows"
 " the running one. Only administrators see this note."
 msgstr ""
-"Nie udało się w tej chwili wczytać listy wszystkich dziewięciu mahadashów; "
-"karta pokazuje obecnie trwający okres. Tę notatkę widzą tylko "
-"administratorzy."
+"Nie udało się teraz wczytać listy wszystkich dziewięciu mahadasz; karta "
+"pokazuje obecnie trwającą. Tę informację widzą tylko administratorzy."
 
 #: includes/class-render.php:6392
 msgid "South Indian chart"
@@ -4023,13 +4030,13 @@ msgstr "Graha"
 #: includes/class-render.php:6456
 #, php-format
 msgid "Mahadasha of %s"
-msgstr "Mahadasza %s"
+msgstr "Mahadasza: %s"
 
 #. translators: %s = planet name
 #: includes/class-render.php:6463
 #, php-format
 msgid "Antardasha of %s"
-msgstr "Antardasza %s"
+msgstr "Antardasza: %s"
 
 #: includes/class-render.php:6467 includes/class-render.php:6717
 msgid "Vimshottari dasha"
@@ -4404,25 +4411,25 @@ msgstr "Naga"
 
 #: includes/class-render.php:6691
 msgid "Mahadasha"
-msgstr "Mahadasha"
+msgstr "Mahadasza"
 
 #: includes/class-render.php:6699
 msgid "Antardasha"
-msgstr "Antardasha"
+msgstr "Antardasza"
 
 #. translators: %s = planet name
 #: includes/class-render.php:6724
 #, php-format
 msgid "Antardashas of %s"
-msgstr "Antardashy dla %s"
+msgstr "Antardasze w mahadaszy: %s"
 
 #: includes/class-render.php:6737
 msgid "Mahadashas"
-msgstr "Mahadashy"
+msgstr "Mahadasze"
 
 #: includes/class-render.php:6762
 msgid "Navamsa Lagna"
-msgstr "Lagna Navamsa"
+msgstr "Lagna Navamsy"
 
 #: includes/class-render.php:6771
 #: includes/views/partials/shortcode-cards.php:453
@@ -4431,27 +4438,27 @@ msgstr "Navamsa (D9)"
 
 #: includes/class-render.php:6821
 msgid "Progressed Sun"
-msgstr "Zaprogresowane Słońce"
+msgstr "Progresywne Słońce"
 
 #: includes/class-render.php:6822
 msgid "Progressed Moon"
-msgstr "Zaprogresowany Księżyc"
+msgstr "Progresywny Księżyc"
 
 #: includes/class-render.php:6835
 msgid "Progressed Ascendant"
-msgstr "Zaprogresowany Ascendent"
+msgstr "Progresywny ascendent"
 
 #: includes/class-render.php:6849
 msgid "Progressed chart"
-msgstr "Karta progresji"
+msgstr "Horoskop progresywny"
 
 #: includes/class-render.php:6856
 msgid "Progressed planets"
-msgstr "Zaprogresowane planety"
+msgstr "Progresywne planety"
 
 #: includes/class-render.php:6859
 msgid "Aspects between progressed planets"
-msgstr "Aspekty między zaprogresowanymi planetami"
+msgstr "Aspekty między progresywnymi planetami"
 
 #: includes/class-render.php:6861
 msgid "Secondary progressions: a day after birth for each year of life."
@@ -4461,15 +4468,15 @@ msgstr "Progresje wtórne: jeden dzień po urodzeniu na każdy rok życia."
 #: includes/class-render.php:6871
 #, php-format
 msgid "Harmonic %d chart"
-msgstr "Karta harmoniczna %d"
+msgstr "Horoskop harmoniczny %d"
 
 #: includes/class-render.php:6879
 msgid ""
 "Harmonic chart: each planet's longitude multiplied by the harmonic number, "
 "and the aspects between them."
 msgstr ""
-"Karta harmoniczna: długość geocentryczna każdej planety pomnożona przez "
-"liczbę harmoniczną oraz aspekty między nimi."
+"Horoskop harmoniczny: długość ekliptyczna każdej planety pomnożona przez "
+"liczbę harmoniczną oraz aspekty między planetami."
 
 #: includes/class-render.php:6883
 msgid "Planets"
@@ -4490,7 +4497,7 @@ msgstr "Gwiazda"
 
 #: includes/class-render.php:6916
 msgid "Conjunct"
-msgstr "Konjunkcja"
+msgstr "Koniunkcja"
 
 #: includes/class-render.php:6916
 msgid "Magnitude"
@@ -4498,7 +4505,7 @@ msgstr "Wielkość gwiazdowa"
 
 #: includes/class-render.php:6917
 msgid "Conjunctions"
-msgstr "Konjunkcje"
+msgstr "Koniunkcje"
 
 #. translators: 1: orb in degrees, 2: number of stars checked
 #: includes/class-render.php:6923
@@ -4507,14 +4514,14 @@ msgid ""
 "Conjunctions within %1$s° of longitude with %2$d bright stars, tropical "
 "zodiac."
 msgstr ""
-"Koniunkcje o orbisie nie większym niż %1$s° długości ekliptycznej z %2$d "
-"jasnymi gwiazdami, zodiak tropikalny."
+"Koniunkcje z orbem do %1$s° długości ekliptycznej z %2$d jasnymi gwiazdami, "
+"zodiak tropikalny."
 
 #. translators: %s: orb in degrees
 #: includes/class-render.php:6925
 #, php-format
 msgid "Conjunctions within %s° of longitude, tropical zodiac."
-msgstr "Kontrakcje w odległości do %s° długości ekliptycznej, zodiak tropowy."
+msgstr "Koniunkcje z orbem do %s° długości ekliptycznej, zodiak tropikalny."
 
 #: includes/class-render.php:6933
 msgid "Life Path"
@@ -4564,8 +4571,8 @@ msgid ""
 "zone name such as tz=\"Europe/Kyiv\", or hours from UTC such as tz=\"+3\". "
 "Only administrators see this note."
 msgstr ""
-"[astroway_natal] nie ma używalnego parametru tz, więc czas urodzenia jest "
-"odczytywany jako UTC. Dodaj nazwę strefy, np. tz=\"Europe/Kyiv\", lub "
+"[astroway_natal] nie ma prawidłowego parametru tz, więc godzina urodzenia "
+"jest odczytywana jako UTC. Dodaj nazwę strefy, np. tz=\"Europe/Kyiv\", lub "
 "różnicę godzinową względem UTC, np. tz=\"+3\". Tę informację widzą tylko "
 "administratorzy."
 
@@ -4630,8 +4637,8 @@ msgid ""
 "This chart needs the birth date, time, latitude and longitude. Only "
 "administrators see this note."
 msgstr ""
-"Ta karta wymaga daty, godziny, szerokości i długości geograficznej "
-"urodzenia. Tylko administratorzy widzą tę notatkę."
+"Ten horoskop wymaga daty i godziny urodzenia oraz szerokości i długości "
+"geograficznej. Tę informację widzą tylko administratorzy."
 
 #. translators: %s = shortcode name
 #: includes/class-shortcodes.php:1565
@@ -4640,16 +4647,16 @@ msgid ""
 "The %s chart could not be loaded just now. Only administrators see this "
 "note."
 msgstr ""
-"Karta %s nie mogła zostać załadowana w tej chwili. Tylko administratorzy "
-"widzą tę notatkę."
+"Nie udało się teraz wczytać horoskopu %s. Tę informację widzą tylko "
+"administratorzy."
 
 #: includes/class-shortcodes.php:1570
 msgid ""
 "This chart needs an API key from api.astroway.info: open AstroWay in the "
 "admin and enter it. Only administrators see this note."
 msgstr ""
-"Ta karta wymaga klucza API z api.astroway.info: otwórz AstroWay w panelu "
-"administracyjnym i wprowadź go. Tylko administratorzy widzą tę notatkę."
+"Ten horoskop wymaga klucza API z api.astroway.info: otwórz AstroWay w panelu"
+" administracyjnym i wpisz go. Tę informację widzą tylko administratorzy."
 
 #: includes/class-shortcodes.php:1575
 msgid ""
@@ -4666,7 +4673,7 @@ msgid ""
 "[%1$s] has a date that does not exist: %2$s = %3$s. Visitors see the form "
 "instead. Only administrators see this note."
 msgstr ""
-"[%1$s] ma datę, która nie istnieje: %2$s = %3$s. Odwiedzający widzą zamiast "
+"[%1$s] zawiera nieistniejącą datę: %2$s = %3$s. Odwiedzający widzą zamiast "
 "tego formularz. Tę informację widzą tylko administratorzy."
 
 #: includes/class-site-key.php:108
@@ -4679,7 +4686,7 @@ msgstr ""
 
 #: includes/class-site-key.php:109
 msgid "api.astroway.info could not reach this site."
-msgstr "api.astroway.info nie połączył się z tą witryną."
+msgstr "api.astroway.info nie mogło połączyć się z tą witryną."
 
 #: includes/class-site-key.php:110
 msgid "this site took too long to answer api.astroway.info."
@@ -4690,20 +4697,20 @@ msgid ""
 "this site answered the check with an error; a security plugin or firewall "
 "that closes the REST API to visitors would do that."
 msgstr ""
-"witryna odpowiedziała na sprawdzenie błędem; tak działa wtyczka "
-"bezpieczeństwa lub zapora zamykająca REST API dla odwiedzających."
+"ta witryna odpowiedziała na sprawdzenie błędem; przyczyną może być wtyczka "
+"zabezpieczająca lub zapora, która blokuje odwiedzającym dostęp do REST API."
 
 #: includes/class-site-key.php:112
 msgid ""
 "the check came back with the wrong answer, often a page cache in front of "
 "the REST API."
 msgstr ""
-"sprawdzenie dostało złą odpowiedź, często przez pamięć podręczną stron przed"
-" REST API."
+"sprawdzenie zwróciło błędną odpowiedź, często z powodu pamięci podręcznej "
+"stron przed REST API."
 
 #: includes/class-site-key.php:113
 msgid "the check came back with a whole page instead of a short answer."
-msgstr "sprawdzenie dostało całą stronę zamiast krótkiej odpowiedzi."
+msgstr "sprawdzenie zwróciło całą stronę zamiast krótkiej odpowiedzi."
 
 #: includes/class-site-key.php:114
 msgid "the site address is not a public https address."
@@ -4720,11 +4727,11 @@ msgstr "poprzedni klucz należy do innego adresu."
 #: includes/class-site-key.php:117
 msgid "api.astroway.info sent an answer this site could not read."
 msgstr ""
-"api.astroway.info przysłał odpowiedź, której ta witryna nie odczytała."
+"api.astroway.info przysłało odpowiedź, której ta witryna nie mogła odczytać."
 
 #: includes/class-site-key.php:119
 msgid "api.astroway.info refused the request."
-msgstr "api.astroway.info odrzucił żądanie."
+msgstr "api.astroway.info odrzuciło żądanie."
 
 #: includes/class-tarot-reading.php:381
 msgid "Summary"
@@ -4734,7 +4741,7 @@ msgstr "Podsumowanie"
 #: includes/class-tarot-reading.php:396 includes/class-tarot.php:345
 #, php-format
 msgid "%s (reversed)"
-msgstr "%s (odwrócony)"
+msgstr "%s (odwrócona)"
 
 #: includes/class-tarot-reading.php:406
 msgid "Card by card"
@@ -4746,15 +4753,15 @@ msgid ""
 "yours in AstroWay, API Key. Only administrators see this note."
 msgstr ""
 "Interpretacja wymaga klucza API: klucz witryny nie obejmuje interpretacji. "
-"Wklej swój w AstroWay, API Key. Tę informację widzą tylko administratorzy."
+"Wklej swój w AstroWay, Klucz API. Tę informację widzą tylko administratorzy."
 
 #: includes/class-tarot-reading.php:427
 msgid ""
 "Today's number of new tarot readings is reached; readings already given are "
 "still shown. Only administrators see this note."
 msgstr ""
-"Dzisiejsza liczba nowych interpretacji tarota została osiągnięta; już "
-"udzielone interpretacje są nadal wyświetlane. Tę informację widzą tylko "
+"Osiągnięto dzisiejszy limit nowych interpretacji tarota; wcześniejsze "
+"interpretacje są nadal wyświetlane. Tę informację widzą tylko "
 "administratorzy."
 
 #: includes/class-tarot-reading.php:428
@@ -4807,7 +4814,7 @@ msgstr "Odwrócona"
 
 #: includes/class-tarot.php:272
 msgid "Element"
-msgstr "Element"
+msgstr "Żywioł"
 
 #: includes/class-tarot.php:279
 msgid "Astrology"
@@ -4857,7 +4864,7 @@ msgstr "Ten widżet jest dostępny w ramach płatnego planu AstroWay."
 
 #: includes/class-tier.php:229
 msgid "Upgrade →"
-msgstr "Ulepsz →"
+msgstr "Przejdź na wyższy plan →"
 
 #: includes/class-widget-manifest.php:59
 #: includes/class-widget-manifest.php:503
@@ -4885,11 +4892,11 @@ msgstr "Domyślne ustawienie witryny"
 
 #: includes/class-widget-manifest.php:100
 msgid "Card pictures"
-msgstr "Obrazy kart"
+msgstr "Obrazki kart"
 
 #: includes/class-widget-manifest.php:100
 msgid "Drawn face, no pictures"
-msgstr "Rysowany awers, bez obrazów"
+msgstr "Rysowany awers, bez obrazków"
 
 #: includes/class-widget-manifest.php:106
 #: assets/js/astroway-blocks-editor.js:77
@@ -5095,7 +5102,7 @@ msgstr "Data (RRRR-MM-DD, puste dla dzisiaj)"
 
 #: includes/class-widget-manifest.php:268
 msgid "All nine mahadashas"
-msgstr "Wszystkie dziewięć mahadash"
+msgstr "Wszystkie dziewięć mahadasz"
 
 #: includes/class-widget-manifest.php:271
 #: includes/class-widget-manifest.php:414
@@ -5104,11 +5111,11 @@ msgstr "Pokaż"
 
 #: includes/class-widget-manifest.php:284
 msgid "Progressed to (YYYY-MM-DD, blank for today)"
-msgstr "Zaprogresowane do (RRRR-MM-DD, puste dla dzisiaj)"
+msgstr "Progresja do dnia (RRRR-MM-DD, puste dla dzisiaj)"
 
 #: includes/class-widget-manifest.php:288
 msgid "Harmonic (2 to 180, 5 by default)"
-msgstr "Harmoniczna (od 2 do 180, domyślnie 5)"
+msgstr "Liczba harmoniczna (od 2 do 180, domyślnie 5)"
 
 #: includes/class-widget-manifest.php:303
 #: includes/class-widget-manifest.php:333
@@ -5117,7 +5124,7 @@ msgstr "Brak"
 
 #: includes/class-widget-manifest.php:304
 msgid "Today's sky over the chart"
-msgstr "Dzisiejsze niebo nad horoskopem"
+msgstr "Dzisiejsze niebo nałożone na horoskop"
 
 #: includes/class-widget-manifest.php:329
 msgid "Chart drawing"
@@ -5176,7 +5183,7 @@ msgstr "Codzienny tarot"
 
 #: includes/class-widget-manifest.php:388
 msgid "Deck"
-msgstr "Pokład"
+msgstr "Talia"
 
 #: includes/class-widget-manifest.php:391
 #: assets/js/astroway-blocks-editor.js:34
@@ -5202,7 +5209,7 @@ msgstr "Krzyż celtycki"
 
 #: includes/class-widget-manifest.php:412
 msgid "Draw again button"
-msgstr "Przycisk \"Losuj ponownie\""
+msgstr "Przycisk „Losuj ponownie”"
 
 #: includes/class-widget-manifest.php:421
 msgid "Cards"
@@ -5358,8 +5365,8 @@ msgid ""
 "In the block editor you can type /astroway instead and pick the block: the "
 "preview shows the finished card, not a placeholder."
 msgstr ""
-"W edytorze bloków możesz zamiast tego wpisać /astroway i wybrać blok: "
-"podgląd pokazuje gotową kartę, a nie symbol zastępczy."
+"W edytorze blokowym możesz zamiast tego wpisać /astroway i wybrać blok: "
+"podgląd pokazuje gotową kartę, a nie element zastępczy."
 
 #: includes/views/admin-api-key.php:107
 msgid "Open the page."
@@ -5370,7 +5377,7 @@ msgid ""
 "The reading is already in the HTML, in your theme's fonts and colours. "
 "Nothing below this panel is required to make it work."
 msgstr ""
-"Interpretacja jest już w kodzie HTML, w czcionkach i kolorach twojego "
+"Interpretacja jest już w kodzie HTML, w krojach pisma i kolorach twojego "
 "motywu. Nic poniżej tego panelu nie jest potrzebne, by działała."
 
 #: includes/views/admin-api-key.php:113
@@ -5401,7 +5408,7 @@ msgid ""
 " Until then they use the shared allowance."
 msgstr ""
 "Witryna prosi api.astroway.info o własny klucz dla widżetów powyżej. Do tego"
-" czasu działają na wspólnym limicie."
+" czasu korzystają one ze wspólnego limitu."
 
 #. translators: 1: why the site key could not be issued, 2: date and time of
 #. the next try
@@ -5411,8 +5418,8 @@ msgid ""
 "This site has no key of its own yet: %1$s The widgets work on the shared "
 "allowance meanwhile. Next try: %2$s."
 msgstr ""
-"Witryna nie ma jeszcze własnego klucza: %1$s Widżety działają w tym czasie "
-"na wspólnym limicie. Następna próba: %2$s."
+"Witryna nie ma jeszcze własnego klucza: %1$s W tym czasie widżety korzystają"
+" ze wspólnego limitu. Następna próba: %2$s."
 
 #: includes/views/admin-api-key.php:165
 msgid "Your API key"
@@ -5502,10 +5509,10 @@ msgid ""
 msgstr ""
 "Wklej klucz z api.astroway.info/dashboard lub zostaw to pole puste. Każdy "
 "widżet działa bez klucza. Jeśli zapiszesz klucz, twój serwer będzie go "
-"podawał przy wywołaniach stojących za widżetami wstawianymi do strony, więc "
+"dołączał do wywołań, z których korzystają widżety wstawiane do strony, więc "
 "płatny plan zaliczy je do własnego limitu, a nie do limitu, który ta witryna"
-" dzieli ze wszystkimi innymi anonimowymi wywołującymi. Zapisanie klucza "
-"dodaje też panel stanu poniżej, a sam klucz służy do wywoływania API z "
+" dzieli ze wszystkimi innymi anonimowymi użytkownikami API. Zapisanie klucza"
+" dodaje też panel stanu poniżej, a sam klucz służy do wywoływania API z "
 "własnego kodu."
 
 #. translators: %s = the constant name, ASTROWAY_API_KEY
@@ -5546,7 +5553,7 @@ msgstr "nieosiągalny, sprawdź połączenie"
 #: includes/views/admin-api-key.php:352
 #, php-format
 msgid "in %s"
-msgstr "w %s"
+msgstr "za %s"
 
 #. translators: %s = relative time.
 #: includes/views/admin-api-key.php:353
@@ -5561,11 +5568,11 @@ msgstr "Domena"
 #: includes/views/admin-api-key.php:375
 #, php-format
 msgid "bound %s ago"
-msgstr "powiązany %s temu"
+msgstr "przypisany %s temu"
 
 #: includes/views/admin-api-key.php:382
 msgid "not bound: the first request binds this site"
-msgstr "niepowiązany: pierwsze żądanie powiąże tę witrynę"
+msgstr "nieprzypisany: pierwsze żądanie przypisze klucz do tej witryny"
 
 #: includes/views/admin-api-key.php:389
 msgid "Source"
@@ -5576,9 +5583,8 @@ msgid ""
 "Limited data: the connected api does not yet expose /v1/auth/keys/me. Plan "
 "and credits shown via legacy fallback."
 msgstr ""
-"Ograniczone dane: podłączony interfejs API nie udostępnia jeszcze ścieżki "
-"/v1/auth/keys/me. Plan i saldo są wyświetlane w trybie awaryjnym opartym na "
-"starszej wersji."
+"Ograniczone dane: podłączone API nie udostępnia jeszcze /v1/auth/keys/me. "
+"Plan i kredyty są wyświetlane zastępczo, starszą metodą."
 
 #: includes/views/admin-api-key.php:399
 msgid ""
@@ -5598,7 +5604,7 @@ msgstr ""
 
 #: includes/views/admin-api-key.php:410
 msgid "What a key adds"
-msgstr "Co dodaje klucz"
+msgstr "Co daje klucz"
 
 #: includes/views/admin-api-key.php:411
 msgid "3 tiers compared"
@@ -5707,9 +5713,9 @@ msgid ""
 "own code. The widgets on your pages are not affected by any of it. Canonical"
 " pricing → %s"
 msgstr ""
-"Każdy wiersz poniżej pierwszego dotyczy wywołania funkcji api.astroway.info "
-"z własnego kodu. Nie ma to żadnego wpływu na widżety na stronach. Ceny "
-"standardowe → %s"
+"Każdy wiersz poniżej pierwszego dotyczy wywoływania api.astroway.info z "
+"własnego kodu. Nie ma to żadnego wpływu na widżety na twoich stronach. "
+"Obowiązujący cennik → %s"
 
 #: includes/views/admin-api-key.php:492
 msgid "How it works"
@@ -5729,10 +5735,10 @@ msgid ""
 msgstr ""
 "Twój serwer wstawia większość widżetów do strony, co wlicza się do limitu "
 "tej witryny wynoszącego 300 żądań na godzinę albo do twojego planu, jeśli "
-"powyżej zapisano płatny klucz. Pozostałe ładują się w ramce w ramach limitu "
-"30 żądań każdego odwiedzającego i mają znak wodny \"Powered by AstroWay\": "
-"ramkę pobiera przeglądarka odwiedzającego, a tam nie ma miejsca na twój "
-"klucz."
+"powyżej zapisano płatny klucz. Pozostałe wczytują się w ramce w ramach "
+"limitu 30 żądań każdego odwiedzającego i mają znak wodny „Powered by "
+"AstroWay”: ramkę pobiera przeglądarka odwiedzającego, a tam nie ma miejsca "
+"na twój klucz."
 
 #: includes/views/admin-api-key.php:500
 msgid "Free key."
@@ -5745,10 +5751,9 @@ msgid ""
 "render, and the watermark on framed widgets stays: the key is not part of "
 "the frame's address."
 msgstr ""
-"Osobisty limit 10 000 wywołań miesięcznie dla kodu, który piszesz sam, oraz "
-"panel z historią aktywności. Nie zmienia tego, co wyświetlają shortcode'y, a"
-" znak wodny na widżetach w ramkach zostaje: klucz nie jest częścią adresu "
-"ramki."
+"Osobisty limit 10 000 wywołań miesięcznie dla własnego kodu oraz panel z "
+"historią aktywności. Nie zmienia tego, co wyświetlają shortcody, a znak "
+"wodny na widżetach w ramkach zostaje: klucz nie jest częścią adresu ramki."
 
 #: includes/views/admin-api-key.php:504
 msgid "Paid key."
@@ -5762,12 +5767,12 @@ msgid ""
 "shared anonymous allowance. Widgets that need a paid endpoint will say so on"
 " the shortcode; none of the current ones do."
 msgstr ""
-"Wyższe limity i więcej wywołań na api.astroway.info, interpretacje pisane "
-"przez AI, priorytetowe wsparcie oraz limit wydatków chroniący przed skokami "
-"rachunków. Widżety wstawiane do stron tej witryny również korzystają z tego "
-"planu zamiast wspólnego anonimowego limitu. Widżety wymagające płatnego "
-"punktu końcowego poinformują o tym w shortcodzie; żaden z obecnych tego nie "
-"wymaga."
+"Wyższe limity i więcej wywołań api.astroway.info, interpretacje pisane przez"
+" AI, priorytetowa pomoc techniczna oraz limit wydatków chroniący przed "
+"nagłym wzrostem rachunków. Widżety wstawiane do stron tej witryny również "
+"korzystają z tego planu zamiast wspólnego anonimowego limitu. Jeśli widżet "
+"wymaga płatnego punktu końcowego, będzie to podane przy shortcodzie; żaden z"
+" obecnych tego nie wymaga."
 
 #: includes/views/admin-settings.php:17
 msgid "Connection, cache, diagnostics."
@@ -5903,7 +5908,7 @@ msgstr "Tabela funkcji"
 #: includes/views/admin-settings.php:164
 #, php-format
 msgid "current tier: %s"
-msgstr "aktualny poziom: %s"
+msgstr "aktualny plan: %s"
 
 #: includes/views/admin-settings.php:174
 msgid "Feature"
@@ -5914,22 +5919,22 @@ msgid ""
 "Matrix is filterable via the `astroway_tier_matrix` filter, so addons can "
 "append their own features."
 msgstr ""
-"Macierz można filtrować za pomocą filtra `astroway_tier_matrix`, dzięki "
-"czemu dodatki mogą dodawać własne funkcje."
+"Tabelę można filtrować za pomocą filtra `astroway_tier_matrix`, dzięki czemu"
+" dodatki mogą dodawać własne funkcje."
 
 #: includes/views/admin-settings.php:204
 msgid "Domain binding"
-msgstr "Powiązanie domeny"
+msgstr "Przypisanie domeny"
 
 #. translators: %s = current domain
 #: includes/views/admin-settings.php:210
 #, php-format
 msgid "bound to: %s"
-msgstr "powiązany z: %s"
+msgstr "przypisany do: %s"
 
 #: includes/views/admin-settings.php:214
 msgid "no domain binding yet"
-msgstr "nie ma jeszcze powiązania z domeną"
+msgstr "brak przypisanej domeny"
 
 #: includes/views/admin-settings.php:224
 msgid "Rebind key"
@@ -5943,7 +5948,7 @@ msgid ""
 "is emailed. Manage keys at %s."
 msgstr ""
 "Obowiązuje od razu. Ograniczone do kilku zmian miesięcznie; właściciel konta"
-" otrzymuje powiadomienie e-mailem. Zarządzaj kluczami na stronie %s."
+" otrzymuje powiadomienie emailem. Zarządzaj kluczami na stronie %s."
 
 #: includes/views/admin-settings.php:245
 msgid "Enter a domain first."
@@ -5984,8 +5989,8 @@ msgid ""
 "policy requires it. The wording is rendered and localized by "
 "api.astroway.info."
 msgstr ""
-"Dodaje do stopki widżetu krótką linię \"informacja, nie profesjonalna "
-"porada\". Domyślnie wyłączone; włącz, jeśli wymagają tego przepisy w twojej "
+"Dodaje do stopki widżetu krótką linię „informacja, nie profesjonalna "
+"porada”. Domyślnie wyłączone; włącz, jeśli wymagają tego przepisy w twojej "
 "jurysdykcji lub polityka zgodności. Treść generuje i tłumaczy "
 "api.astroway.info."
 
@@ -6014,7 +6019,7 @@ msgid ""
 "A deep blue card with stars and gold, the same on any site. Best on dark or "
 "photo-heavy themes."
 msgstr ""
-"Granatowa karta z gwiazdami i złotem, taka sama na każdej stronie. Najlepsza"
+"Granatowa karta z gwiazdami i złotem, taka sama w każdej witrynie. Najlepsza"
 " na ciemnych motywach i tych z dużymi zdjęciami."
 
 #: includes/views/admin-settings.php:309
@@ -6029,7 +6034,7 @@ msgid ""
 "One widget can look different from the rest: add %1$s to its shortcode, or "
 "pick a style in the block's %2$s."
 msgstr ""
-"Jeden widżet może wyglądać inaczej niż reszta: dodaj %1$s do jego shortcode "
+"Jeden widżet może wyglądać inaczej niż reszta: dodaj %1$s do jego shortcodu "
 "albo wybierz styl w %2$s bloku."
 
 #. translators: 1: example shortcode attribute, 2: block settings panel name
@@ -6072,8 +6077,8 @@ msgid ""
 "cannot style it. Choose this if your host blocks outgoing requests, or to "
 "compare the two."
 msgstr ""
-"Przeglądarka każdego odwiedzającego ładuje widżet z api.astroway.info. Nic "
-"nie trafia do kodu źródłowego twojej strony, więc treść nie jest "
+"Przeglądarka każdego odwiedzającego wczytuje widżet z api.astroway.info. Nic"
+" nie trafia do kodu źródłowego twojej strony, więc treść nie jest "
 "indeksowana, a twój motyw nie może nadać jej wyglądu. Wybierz to, jeśli twój"
 " hosting blokuje żądania wychodzące, albo by porównać oba sposoby."
 
@@ -6095,7 +6100,7 @@ msgstr "Codzienne alerty tranzytowe"
 
 #: includes/views/admin-settings.php:397
 msgid "email on the days the sky does something"
-msgstr "e-mail w dni, gdy na niebie coś się dzieje"
+msgstr "email w dni, gdy na niebie coś się dzieje"
 
 #: includes/views/admin-settings.php:404
 msgid ""
@@ -6103,19 +6108,18 @@ msgid ""
 "on any plan."
 msgstr ""
 "Alerty tranzytowe są częścią planu Pro. Wszystko inne na tej stronie działa "
-"na każdym planie."
+"w każdym planie."
 
 #: includes/views/admin-settings.php:405
 msgid "Transit alerts need an API key. Paste one on the Getting started page."
 msgstr ""
-"Alerty tranzytowe wymagają klucza API. Wklej go na stronie \"Pierwsze "
-"kroki\"."
+"Alerty tranzytowe wymagają klucza API. Wklej go na stronie „Pierwsze kroki”."
 
 #: includes/views/admin-settings.php:414
 msgid ""
 "Send a daily email when a planet stations or the Moon goes void of course"
 msgstr ""
-"Wysyłaj codzienny e-mail, gdy planeta staje w stacji lub Księżyc wchodzi w "
+"Wysyłaj codzienny email, gdy planeta wchodzi w stację lub Księżyc wchodzi w "
 "okres bez kursu"
 
 #: includes/views/admin-settings.php:415
@@ -6128,7 +6132,7 @@ msgstr ""
 
 #: includes/views/admin-settings.php:420
 msgid "Hour to send, on your site clock"
-msgstr "Godzina wysyłki, według zegara twojej witryny"
+msgstr "Godzina wysyłki, według czasu twojej witryny"
 
 #: includes/views/admin-settings.php:425
 msgid ""
@@ -6238,13 +6242,13 @@ msgstr "Lista stref czasowych IANA"
 
 #: includes/views/admin-shortcodes.php:78
 msgid "Filter shortcodes"
-msgstr "Filtruj shortcode'y"
+msgstr "Filtruj shortcody"
 
 #. translators: %d is the number of shortcodes
 #: includes/views/admin-shortcodes.php:82
 #, php-format
 msgid "Filter %d shortcodes: name, tag or what it does"
-msgstr "Filtruj shortcode'y (%d): nazwa, tag lub działanie"
+msgstr "Filtruj shortcody (%d): nazwa, tag lub działanie"
 
 #: includes/views/admin-shortcodes.php:116
 msgid "Parameter"
@@ -6307,7 +6311,7 @@ msgstr "Punkt końcowy aktualizacji"
 
 #: includes/views/partials/admin-channel-b-status.php:46
 msgid "Library loaded"
-msgstr "Biblioteka została załadowana"
+msgstr "Biblioteka została wczytana"
 
 #: includes/views/partials/admin-channel-b-status.php:50
 msgid "API key set"
@@ -6317,9 +6321,11 @@ msgstr "Klucz API ustawiony"
 msgid "Last update check"
 msgstr "Ostatnie sprawdzenie aktualizacji"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "temu"
+#, php-format
+msgid "%s ago"
+msgstr "%s temu"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"
@@ -6349,7 +6355,7 @@ msgid ""
 "specification. Each one needs an API key. The widgets above are hand-built "
 "and read better; these cover everything else the api can calculate."
 msgstr ""
-"Jeszcze %1$d shortcode'ów w %2$d rodzinach, wygenerowanych ze specyfikacji "
+"Jeszcze %1$d shortcodów w %2$d rodzinach, wygenerowanych ze specyfikacji "
 "API. Każdy wymaga klucza API. Widżety powyżej zostały zrobione ręcznie i "
 "czyta się je lepiej; te obejmują wszystko inne, co API potrafi obliczyć."
 
@@ -6379,7 +6385,7 @@ msgstr "Tryb anonimowy"
 
 #: includes/views/partials/admin-hero.php:50
 msgid "300 requests / hour / site"
-msgstr "300 żądań na godzinę na stronę"
+msgstr "300 żądań na godzinę na witrynę"
 
 #: includes/views/partials/admin-hero.php:59
 msgid "View paid plans"
@@ -6443,17 +6449,17 @@ msgstr "Godzina urodzenia w formacie HH:MM (24-godzinny)."
 
 #: includes/views/partials/shortcode-cards.php:24
 msgid "WGS-84 latitude (e.g. 50.45)."
-msgstr "Szerokość geograficzna WGS-84 (np. 50,45)."
+msgstr "Szerokość geograficzna WGS-84 (np. 50.45)."
 
 #: includes/views/partials/shortcode-cards.php:25
 msgid "WGS-84 longitude (e.g. 30.52)."
-msgstr "Długość geograficzna WGS-84 (np. 30,52)."
+msgstr "Długość geograficzna WGS-84 (np. 30.52)."
 
 #: includes/views/partials/shortcode-cards.php:26
 #: includes/views/partials/shortcode-cards.php:115
 #: includes/views/partials/shortcode-cards.php:130
 msgid "IANA timezone (e.g. Europe/Kyiv)."
-msgstr "Strefa czasowa IANA (np. Europa/Kijów)."
+msgstr "Strefa czasowa IANA (np. Europe/Kyiv)."
 
 #: includes/views/partials/shortcode-cards.php:27
 msgid "Display name on the chart."
@@ -6466,8 +6472,8 @@ msgid ""
 "so set this to match."
 msgstr ""
 "Paleta rysunku koła: light (domyślnie), dark lub console. Tekst obok sam "
-"dopasowuje się do motywu; koło jest obrazem i tego nie potrafi, więc ustaw "
-"to pod motyw."
+"dopasowuje się do motywu; koło jest obrazkiem i tego nie potrafi, więc ustaw"
+" paletę pasującą do motywu."
 
 #: includes/views/partials/shortcode-cards.php:33
 msgid "Daily Horoscope"
@@ -6487,8 +6493,8 @@ msgid ""
 "One of: aries, taurus, gemini, cancer, leo, virgo, libra, scorpio, "
 "sagittarius, capricorn, aquarius, pisces."
 msgstr ""
-"Jeden z: baran, byk, bliźnięta, rak, lew, panna, wagę, skorpion, strzelec, "
-"koziorożec, wodnik, ryby."
+"Jeden z: aries, taurus, gemini, cancer, leo, virgo, libra, scorpio, "
+"sagittarius, capricorn, aquarius, pisces."
 
 #: includes/views/partials/shortcode-cards.php:39
 #: includes/views/partials/shortcode-cards.php:51
@@ -6522,8 +6528,8 @@ msgid ""
 "Horoscope for the current week, anchored to Monday. Rendered into the page, "
 "not an iframe."
 msgstr ""
-"Horoskop na bieżący tydzień, zaczynający się od poniedziałku. Renderowany na"
-" stronie, nie w ramce iframe."
+"Horoskop na bieżący tydzień, zaczynający się od poniedziałku. Wstawiany do "
+"strony, nie w ramce iframe."
 
 #: includes/views/partials/shortcode-cards.php:53
 msgid "Any date inside the week you want. Defaults to today."
@@ -6538,8 +6544,8 @@ msgid ""
 "Horoscope for the current month, anchored to the 1st. Rendered into the "
 "page, not an iframe."
 msgstr ""
-"Horoskop na bieżący miesiąc, zaczynający się od 1. dnia. Renderowany na "
-"stronie, nie w ramce iframe."
+"Horoskop na bieżący miesiąc, zaczynający się od 1. dnia. Wstawiany do "
+"strony, nie w ramce iframe."
 
 #: includes/views/partials/shortcode-cards.php:66
 #: includes/views/partials/shortcode-cards.php:178
@@ -6636,7 +6642,7 @@ msgid ""
 "moon sign\" on its own, without the whole chart around it."
 msgstr ""
 "Znak, stopień i dom Księżyca z horoskopu urodzeniowego. Samodzielnie "
-"odpowiada na pytanie \"jaki jest mój znak Księżyca\", bez całego horoskopu "
+"odpowiada na pytanie „jaki jest mój znak Księżyca”, bez całego horoskopu "
 "wokół."
 
 #: includes/views/partials/shortcode-cards.php:113
@@ -6669,8 +6675,8 @@ msgid ""
 "WGS-84 latitude. Without it the card renders nothing rather than the wrong "
 "horizon."
 msgstr ""
-"Szerokość geograficzna WGS-84. Bez niej karta nie pokazuje nic, zamiast "
-"błędnego horyzontu."
+"Szerokość geograficzna WGS-84. Bez niej karta nic nie pokazuje, aby nie "
+"podać błędnego horyzontu."
 
 #: includes/views/partials/shortcode-cards.php:136
 msgid "Daily Tarot Card"
@@ -6685,12 +6691,13 @@ msgid ""
 "Deck slug: rider-waite (default), marseille, or lenormand. Only rider-waite "
 "renders into the page; the other two load in a frame."
 msgstr ""
-"Slug talii: rider-waite (domyślnie), marseille lub lenormand. Tylko rider-"
-"waite jest wstawiana do strony; pozostałe dwie ładują się w ramce."
+"Uproszczona nazwa talii: rider-waite (domyślnie), marseille lub lenormand. "
+"Tylko rider-waite jest wstawiana do strony; pozostałe dwie wczytują się w "
+"ramce."
 
 #: includes/views/partials/shortcode-cards.php:146
 msgid "Tarot Spread of the Day"
-msgstr "Rozkład tarota dnia"
+msgstr "Tarotowy rozkład dnia"
 
 #: includes/views/partials/shortcode-cards.php:147
 msgid ""
@@ -6698,8 +6705,8 @@ msgid ""
 "site, each card read in its position. Rendered into the page; no key needed."
 msgstr ""
 "Przeszłość, teraźniejszość i przyszłość albo Krzyż celtycki, losowane raz "
-"dziennie dla tej witryny; każda karta odczytana na swojej pozycji. "
-"Renderowane na stronie; klucz nie jest potrzebny."
+"dziennie dla tej witryny; każda karta jest interpretowana na swojej pozycji."
+" Wstawiane do strony; klucz nie jest potrzebny."
 
 #: includes/views/partials/shortcode-cards.php:151
 msgid ""
@@ -6714,7 +6721,7 @@ msgid ""
 "yes (default) shows a Draw again button that deals the visitor a new spread,"
 " not kept or cached; no hides it."
 msgstr ""
-"yes (domyślnie) pokazuje przycisk \"Losuj ponownie\", który rozdaje "
+"yes (domyślnie) pokazuje przycisk „Losuj ponownie”, który rozdaje "
 "odwiedzającemu nowy rozkład, niezapisywany i niebuforowany; no go ukrywa."
 
 #: includes/views/partials/shortcode-cards.php:157
@@ -6723,7 +6730,8 @@ msgstr "Mini horoskop urodzeniowy"
 
 #: includes/views/partials/shortcode-cards.php:158
 msgid "The natal wheel drawn small, for a sidebar. Loads in a frame."
-msgstr "Małe koło urodzeniowe do paska bocznego. Ładuje się w ramce."
+msgstr ""
+"Małe koło horoskopu urodzeniowego do panelu bocznego. Wczytuje się w ramce."
 
 #: includes/views/partials/shortcode-cards.php:167
 #: includes/views/partials/shortcode-cards.php:179
@@ -6744,8 +6752,8 @@ msgstr "Prognoza miesięczna"
 msgid ""
 "Four weeks ahead for one sign, each with its own theme. Loads in a frame."
 msgstr ""
-"Cztery tygodnie do przodu dla jednego znaku, każdy z własnym tematem. Ładuje"
-" się w ramce."
+"Cztery tygodnie do przodu dla jednego znaku, każdy z własnym tematem. "
+"Wczytuje się w ramce."
 
 #: includes/views/partials/shortcode-cards.php:184
 msgid "Moon Transit Timeline"
@@ -6755,8 +6763,8 @@ msgstr "Oś czasu tranzytów Księżyca"
 msgid ""
 "The next seven days of Moon ingresses. Not sign-specific. Loads in a frame."
 msgstr ""
-"Ingresy Księżyca na najbliższe siedem dni. Niezależne od znaku. Ładuje się w"
-" ramce."
+"Ingresy Księżyca na najbliższe siedem dni. Niezależne od znaku. Wczytuje się"
+" w ramce."
 
 #: includes/views/partials/shortcode-cards.php:189
 msgid "Day the seven start from. Defaults to today."
@@ -6774,7 +6782,7 @@ msgid ""
 msgstr ""
 "Horoskop D1 rysowany w stylu północno- lub południowoindyjskim, z grahami, "
 "trwającą daszą i jogami. Wymaga klucza witryny lub klucza API; bez niego "
-"ładuje się w ramce."
+"wczytuje się w ramce."
 
 #: includes/views/partials/shortcode-cards.php:206
 msgid "north (default), south, or none to leave the drawing out."
@@ -6789,8 +6797,8 @@ msgid ""
 "Where the planets stand on a given date. Loads in a frame: there is no page-"
 "side template for it yet."
 msgstr ""
-"Położenie planet w danym dniu. Wyświetla się w ramce: nie ma jeszcze "
-"szablonu strony dla tej sekcji."
+"Położenie planet w danym dniu. Wczytuje się w ramce: nie ma jeszcze szablonu"
+" po stronie witryny."
 
 #: includes/views/partials/shortcode-cards.php:223
 msgid ""
@@ -6798,9 +6806,9 @@ msgid ""
 "Rahu kaal with the other windows, for a date and place. Needs a site key or "
 "an API key; without one it loads in a frame."
 msgstr ""
-"Pięć elementów dnia z godzinami ich końca, wschód i zachód słońca oraz Rahu "
-"kaal z innymi oknami czasu, dla daty i miejsca. Wymaga klucza witryny lub "
-"klucza API; bez niego ładuje się w ramce."
+"Pięć członów dnia z godzinami ich końca, wschód i zachód Słońca oraz Rahu "
+"kaal z innymi oknami czasowymi, dla podanej daty i miejsca. Wymaga klucza "
+"witryny lub klucza API; bez niego wczytuje się w ramce."
 
 #: includes/views/partials/shortcode-cards.php:232
 #: includes/views/partials/shortcode-cards.php:410
@@ -6814,7 +6822,7 @@ msgid ""
 "a site key or an API key."
 msgstr ""
 "Miesiąc Księżyca: znak, w którym jest każdego dnia, fazy oraz godziny faz i "
-"każdego okresu Księżyca bez kursu według zegara witryny. Wymaga klucza "
+"każdego okresu Księżyca bez kursu według czasu witryny. Wymaga klucza "
 "witryny lub klucza API."
 
 #: includes/views/partials/shortcode-cards.php:243
@@ -6830,12 +6838,12 @@ msgstr "Język karty, np. hi lub en. Puste oznacza język witryny."
 msgid ""
 "Life Path, Expression, Soul Urge and Personality numbers. Loads in a frame."
 msgstr ""
-"Liczby ścieżki życia, ekspresji, pragnienia duszy i osobowości. Wyświetlane "
-"w ramce."
+"Liczby drogi życia, ekspresji, duszy i osobowości. Wczytuje się w ramce."
 
 #: includes/views/partials/shortcode-cards.php:253
 msgid "Full birth name. The letters are what the numbers are built from."
-msgstr "Pełne imię i nazwisko z urodzenia. Z tych liter powstają liczby."
+msgstr ""
+"Pełne imię i nazwisko nadane przy urodzeniu. Z tych liter powstają liczby."
 
 #: includes/views/partials/shortcode-cards.php:255
 msgid "pythagorean (default), chaldean, kabbalistic or tamil."
@@ -6851,7 +6859,7 @@ msgid ""
 " eleven. Rendered into the page; no key needed."
 msgstr ""
 "Każda para znaków według klasycznej relacji albo jeden znak wobec "
-"pozostałych jedenastu. Renderowane na stronie; klucz nie jest potrzebny."
+"pozostałych jedenastu. Wstawiane do strony; klucz nie jest potrzebny."
 
 #: includes/views/partials/shortcode-cards.php:266
 msgid "One sign against the others; leave it out for all pairs."
@@ -6866,8 +6874,8 @@ msgid ""
 "Compatibility score and the cross-aspects behind it, for two birth charts. "
 "Rendered into the page; no key needed."
 msgstr ""
-"Wynik zgodności i stojące za nim aspekty krzyżowe dla dwóch horoskopów "
-"urodzeniowych. Wstawiane do strony; klucz nie jest potrzebny."
+"Wynik zgodności i aspekty między dwoma horoskopami urodzeniowymi, na których"
+" się opiera. Wstawiane do strony; klucz nie jest potrzebny."
 
 #: includes/views/partials/shortcode-cards.php:276
 msgid "First person: birth date in YYYY-MM-DD."
@@ -6904,9 +6912,7 @@ msgstr "Druga osoba: data urodzenia w formacie RRRR-MM-DD."
 
 #: includes/views/partials/shortcode-cards.php:283
 msgid "Second person: birth time in HH:MM. Optional in the same way."
-msgstr ""
-"Druga osoba: godzina urodzenia w formacie GG:MM. Opcjonalna w ten sam "
-"sposób."
+msgstr "Druga osoba: godzina urodzenia w formacie GG:MM. Również opcjonalna."
 
 #: includes/views/partials/shortcode-cards.php:284
 msgid "Second person: latitude."
@@ -6979,8 +6985,8 @@ msgstr "Długość geograficzna miejsca urodzenia."
 msgid ""
 "IANA timezone or UTC offset of the birth; blank looks it up from the place."
 msgstr ""
-"Strefa czasowa IANA lub przesunięcie UTC w chwili urodzenia; puste ustala ją"
-" na podstawie miejsca."
+"Strefa czasowa IANA lub przesunięcie UTC w chwili urodzenia; jeśli pole jest"
+" puste, zostanie ustalone na podstawie miejsca."
 
 #: includes/views/partials/shortcode-cards.php:304
 msgid "Year of the return. Blank for the one in force now."
@@ -7004,7 +7010,8 @@ msgstr "Długość geograficzna tego miejsca."
 #: includes/views/partials/shortcode-cards.php:326
 msgid "Timezone the moment is shown in. Blank shows it in UTC."
 msgstr ""
-"Strefa czasowa, w której pokazana jest chwila. Puste pokazuje ją w UTC."
+"Strefa czasowa, w której pokazana jest chwila. Jeśli pole jest puste, "
+"używany jest czas UTC."
 
 #: includes/views/partials/shortcode-cards.php:308
 #: includes/views/partials/shortcode-cards.php:327
@@ -7046,9 +7053,9 @@ msgid ""
 "value, and the Nadi and Bhakoot doshas. Without dates it asks the visitor "
 "for both births. Needs a site key or an API key."
 msgstr ""
-"Wedyjskie dopasowanie kundli na 36 punktów: osiem kut z wartością dla każdej"
-" osoby oraz Nadi dosza i Bhakut dosza. Bez dat pyta odwiedzającego o oba "
-"urodzenia. Wymaga klucza witryny lub klucza API."
+"Wedyjskie dopasowanie kundli w skali do 36 punktów: osiem kut z wartością "
+"dla każdej osoby oraz Nadi dosza i Bhakut dosza. Bez dat pyta odwiedzającego"
+" o dane obu urodzeń. Wymaga klucza witryny lub klucza API."
 
 #: includes/views/partials/shortcode-cards.php:337
 msgid ""
@@ -7077,7 +7084,8 @@ msgstr "Pierwsza osoba: długość geograficzna. Wymagana."
 #: includes/views/partials/shortcode-cards.php:426
 msgid "First person: IANA timezone; blank looks it up from the place."
 msgstr ""
-"Pierwsza osoba: strefa czasowa IANA; puste ustala ją na podstawie miejsca."
+"Pierwsza osoba: strefa czasowa IANA; jeśli pole jest puste, zostanie "
+"ustalona na podstawie miejsca."
 
 #: includes/views/partials/shortcode-cards.php:342
 #: includes/views/partials/shortcode-cards.php:427
@@ -7109,7 +7117,8 @@ msgstr "Druga osoba: długość geograficzna. Wymagana."
 #: includes/views/partials/shortcode-cards.php:432
 msgid "Second person: IANA timezone; blank looks it up from the place."
 msgstr ""
-"Druga osoba: strefa czasowa IANA; puste ustala ją na podstawie miejsca."
+"Druga osoba: strefa czasowa IANA; jeśli pole jest puste, zostanie ustalona "
+"na podstawie miejsca."
 
 #: includes/views/partials/shortcode-cards.php:348
 #: includes/views/partials/shortcode-cards.php:433
@@ -7122,9 +7131,9 @@ msgid ""
 "which of the three phases. Without a date it asks the visitor for the birth."
 " Needs a site key or an API key."
 msgstr ""
-"Czy dziś trwa siedem i pół roku Saturna nad urodzeniowym Księżycem i która z"
-" trzech faz. Bez daty pyta odwiedzającego o dane urodzenia. Wymaga klucza "
-"witryny lub klucza API."
+"Czy dziś trwa siedem i pół roku Saturna nad urodzeniowym Księżycem i która "
+"to z trzech faz. Bez daty pyta odwiedzającego o dane urodzenia. Wymaga "
+"klucza witryny lub klucza API."
 
 #: includes/views/partials/shortcode-cards.php:360
 #: includes/views/partials/shortcode-cards.php:376
@@ -7154,7 +7163,9 @@ msgstr "Długość geograficzna miejsca urodzenia. Wymagana."
 #: includes/views/partials/shortcode-cards.php:491
 #: includes/views/partials/shortcode-cards.php:506
 msgid "IANA timezone; blank looks it up from the place."
-msgstr "Strefa czasowa IANA; puste pole wyszukuje ją na podstawie miejsca."
+msgstr ""
+"Strefa czasowa IANA; jeśli pole jest puste, zostanie ustalona na podstawie "
+"miejsca."
 
 #: includes/views/partials/shortcode-cards.php:370
 msgid "Mangal and Kaal Sarp Dosha"
@@ -7166,7 +7177,7 @@ msgid ""
 "Kaal Sarp, full or partial. Without a date it asks the visitor for the "
 "birth. Needs a site key or an API key."
 msgstr ""
-"Mangal dosza z domami, w które wpada Mars liczonymi od każdego punktu "
+"Mangal dosza z domami, w które wpada Mars, liczonymi od każdego punktu "
 "odniesienia, oraz Kaal Sarp, pełna lub częściowa. Bez daty pyta "
 "odwiedzającego o dane urodzenia. Wymaga klucza witryny lub klucza API."
 
@@ -7180,8 +7191,8 @@ msgid ""
 "and weight, and the stones it advises against. Without a date it asks the "
 "visitor for the birth. Needs a site key or an API key."
 msgstr ""
-"Kamienie życia, szczęścia i wspierające dla horoskopu z dniem, palcem, "
-"metalem i wagą oraz kamienie, których należy unikać. Bez daty pyta "
+"Kamień życia, kamień szczęścia i kamień dobroczynny dla horoskopu z dniem, "
+"palcem, metalem i wagą oraz kamienie, których należy unikać. Bez daty pyta "
 "odwiedzającego o dane urodzenia. Wymaga klucza witryny lub klucza API."
 
 #: includes/views/partials/shortcode-cards.php:403
@@ -7205,7 +7216,7 @@ msgstr "Długość geograficzna miejsca."
 #: includes/views/partials/shortcode-cards.php:411
 msgid "Date in YYYY-MM-DD. Blank is today on the site's clock."
 msgstr ""
-"Data w formacie RRRR-MM-DD. Puste oznacza dzisiejszą datę według zegara "
+"Data w formacie RRRR-MM-DD. Puste oznacza dzisiejszą datę według czasu "
 "witryny."
 
 #: includes/views/partials/shortcode-cards.php:417
@@ -7218,10 +7229,10 @@ msgid ""
 " place. Without dates it asks the visitor for both. Needs a site key or an "
 "API key; on an API key each new chart costs 50 credits."
 msgstr ""
-"Jeden horoskop dla pary, postawiony na punkt środkowy między dwoma "
-"urodzeniami w czasie i miejscu. Bez dat pyta odwiedzającego o obie. Wymaga "
-"klucza witryny lub klucza API; z kluczem API każdy nowy horoskop kosztuje 50"
-" kredytów."
+"Jeden horoskop dla pary, obliczony dla punktu środkowego w czasie i "
+"przestrzeni między dwoma urodzeniami. Bez dat pyta odwiedzającego o obie. "
+"Wymaga klucza witryny lub klucza API; z kluczem API każdy nowy horoskop "
+"kosztuje 50 kredytów."
 
 #: includes/views/partials/shortcode-cards.php:422
 msgid ""
@@ -7233,7 +7244,7 @@ msgstr ""
 
 #: includes/views/partials/shortcode-cards.php:438
 msgid "Vimshottari Dasha"
-msgstr "Vimshottari Dasha"
+msgstr "Dasza Wimszottari"
 
 #: includes/views/partials/shortcode-cards.php:439
 msgid ""
@@ -7241,21 +7252,21 @@ msgid ""
 "mahadasha; timeline=\"1\" adds all nine mahadashas. Drawn into the page. "
 "Needs a site key or an API key."
 msgstr ""
-"Bieżąca mahadasha i antardasha wraz z dziewięcioma antardashami mahadashy; "
-"timeline=\"1\" dodaje wszystkie dziewięć mahadash. Rysowane na stronie. "
-"Wymaga klucza strony lub klucza API."
+"Bieżąca mahadasza i antardasza wraz z dziewięcioma antardaszami mahadaszy; "
+"timeline=\"1\" dodaje wszystkie dziewięć mahadasz. Rysowane na stronie. "
+"Wymaga klucza witryny lub klucza API."
 
 #: includes/views/partials/shortcode-cards.php:448
 msgid "1 to list all nine mahadashas from birth."
-msgstr "1, aby wylistować wszystkie dziewięć mahadash od urodzenia."
+msgstr "1, aby wyświetlić wszystkie dziewięć mahadasz od urodzenia."
 
 #: includes/views/partials/shortcode-cards.php:454
 msgid ""
 "The ninth-part chart: its Lagna and the grahas by sign and house. Drawn into"
 " the page. Needs a site key or an API key."
 msgstr ""
-"Karta dziewiątej części: jej Lagna oraz grahy według znaku i domu. Rysowane "
-"na stronie. Wymaga klucza strony lub klucza API."
+"Horoskop dziewiątej części: jego Lagna oraz grahy według znaku i domu. "
+"Rysowany na stronie. Wymaga klucza witryny lub klucza API."
 
 #: includes/views/partials/shortcode-cards.php:467
 msgid "Secondary Progressions"
@@ -7267,29 +7278,30 @@ msgid ""
 "aspects, for today. Drawn into the page. Needs an API key; each new chart "
 "costs 50 credits."
 msgstr ""
-"Zaprogresowane Słońce, Księżyc i Ascendent, wszystkie zaprogresowane planety"
-" i ich aspekty, na dzisiejszy dzień. Rysowane na stronie. Wymaga klucza API;"
-" każda nowa karta kosztuje 50 kredytów."
+"Progresywne Słońce, Księżyc i ascendent, wszystkie progresywne planety i ich"
+" aspekty, na dzisiejszy dzień. Rysowane na stronie. Wymaga klucza API; każdy"
+" nowy horoskop kosztuje 50 kredytów."
 
 #: includes/views/partials/shortcode-cards.php:477
 msgid "Progress to this date in YYYY-MM-DD instead of today."
-msgstr "Zaprogresuj do tej daty w formacie RRRR-MM-DD zamiast dzisiaj."
+msgstr "Progresja do tej daty w formacie RRRR-MM-DD zamiast do dzisiaj."
 
 #: includes/views/partials/shortcode-cards.php:482
 msgid "Harmonic Chart"
-msgstr "Karta harmoniczna"
+msgstr "Horoskop harmoniczny"
 
 #: includes/views/partials/shortcode-cards.php:483
 msgid ""
 "The natal wheel with every longitude multiplied by the harmonic, and its "
 "planets. Drawn into the page. Needs an API key."
 msgstr ""
-"Karta natalna z każdą długością geocentryczną pomnożoną przez liczbę "
-"harmoniczną oraz jej planety. Rysowane na stronie. Wymaga klucza API."
+"Koło horoskopu urodzeniowego z każdą długością ekliptyczną pomnożoną przez "
+"liczbę harmoniczną oraz jego planety. Rysowane na stronie. Wymaga klucza "
+"API."
 
 #: includes/views/partials/shortcode-cards.php:492
 msgid "Harmonic from 2 to 180; 5 by default."
-msgstr "Harmoniczna od 2 do 180; domyślnie 5."
+msgstr "Liczba harmoniczna od 2 do 180; domyślnie 5."
 
 #: includes/views/partials/shortcode-cards.php:497
 msgid "Fixed Stars"
@@ -7300,8 +7312,8 @@ msgid ""
 "Natal planets in conjunction with 36 bright fixed stars, within a degree, "
 "closest first. Drawn into the page. Needs an API key."
 msgstr ""
-"Planety natalne w koniunkcji z 36 jasnymi gwiazdami stałymi, o orbisie do "
-"jednego stopnia, zaczynając od najbliższych. Wstawione na stronę. Wymaga "
+"Planety urodzeniowe w koniunkcji z 36 jasnymi gwiazdami stałymi, z orbem do "
+"jednego stopnia, zaczynając od najbliższych. Rysowane na stronie. Wymaga "
 "klucza API."
 
 #: includes/views/partials/shortcode-cards.php:511
@@ -7379,7 +7391,7 @@ msgstr ""
 
 #: includes/views/partials/shortcode-cards.php:549
 msgid "How far ahead to look, 1 to 30. Defaults to 7."
-msgstr "Jak daleko do przodu szukać, od 1 do 30. Domyślnie 7."
+msgstr "Liczba dni do przodu, od 1 do 30. Domyślnie 7."
 
 #: includes/views/partials/shortcode-cards.php:554
 msgid "Planetary Hours"
@@ -7391,7 +7403,7 @@ msgid ""
 "reader is in marked."
 msgstr ""
 "Dwadzieścia cztery godziny planetarne dnia w jednym miejscu, z zaznaczoną "
-"godziną, w której jest czytelnik."
+"bieżącą godziną."
 
 #: includes/views/partials/shortcode-cards.php:559
 msgid "WGS-84 latitude. The hours are the day divided by this horizon."
@@ -7408,8 +7420,8 @@ msgid ""
 "The year ahead for one sign. Also answers to [astroway_horoscope_yearly], "
 "the name it had as a generated shortcode."
 msgstr ""
-"Rok przed nami dla jednego znaku. Działa też jako "
-"[astroway_horoscope_yearly], pod tą nazwą występował jako wygenerowany "
+"Nadchodzący rok dla jednego znaku. Działa też jako "
+"[astroway_horoscope_yearly]; pod tą nazwą występował jako wygenerowany "
 "shortcode."
 
 #: includes/views/partials/shortcode-cards.php:572
@@ -7429,8 +7441,8 @@ msgid ""
 "How two signs read together. Prose, not a percentage: the endpoint returns "
 "no score and inventing one would be a number with no calculation behind it."
 msgstr ""
-"Jak dwa znaki czytają się razem. Proza, nie procent: punkt końcowy nie "
-"zwraca wyniku, a wymyślony byłby liczbą bez żadnych obliczeń za nią."
+"Jak dwa znaki do siebie pasują. Opis, nie procent: punkt końcowy nie zwraca "
+"wyniku, a wymyślony byłby liczbą, za którą nie stoją żadne obliczenia."
 
 #: includes/views/partials/shortcode-cards.php:583
 msgid "First sign in English, lowercase."
@@ -7462,15 +7474,15 @@ msgstr "Sekcja"
 
 #: assets/js/astroway-blocks-editor.js:238
 msgid "Zodiac sign for blocks inside"
-msgstr "Znak zodiaku dla bloków wewnątrz"
+msgstr "Znak zodiaku dla bloków umieszczonych wewnątrz"
 
 #: assets/js/astroway-blocks-editor.js:245
 msgid "Language for blocks inside"
-msgstr "Język dla bloków wewnątrz"
+msgstr "Język dla bloków umieszczonych wewnątrz"
 
 #: assets/js/astroway-blocks-editor.js:252
 msgid "Style for blocks inside"
-msgstr "Styl dla bloków wewnątrz"
+msgstr "Styl dla bloków umieszczonych wewnątrz"
 
 #: assets/js/astroway-blocks-editor.js:259
 msgid "Layout on the page"
@@ -7485,7 +7497,7 @@ msgid ""
 "Tabs need JavaScript. Without it the cards stay stacked, so nothing is lost."
 msgstr ""
 "Do działania zakładek potrzebny jest JavaScript. Bez niego karty pozostają "
-"ułożone w stosie, więc nic się nie gubi."
+"jedna pod drugą, więc nic nie ginie."
 
 #: blocks/ashtakoot/block.json
 msgctxt "block title"
@@ -7560,9 +7572,9 @@ msgid ""
 "value, and the Nadi and Bhakoot doshas. Without dates it asks the visitor "
 "for both births. Needs a site key or an API key."
 msgstr ""
-"Wedyjskie dopasowanie kundli na 36 punktów: osiem kut z wartością dla każdej"
-" osoby oraz Nadi dosza i Bhakut dosza. Bez dat pyta odwiedzającego o oba "
-"urodzenia. Wymaga klucza witryny lub klucza API."
+"Wedyjskie dopasowanie kundli w skali do 36 punktów: osiem kut z wartością "
+"dla każdej osoby oraz Nadi dosza i Bhakut dosza. Bez dat pyta odwiedzającego"
+" o dane obu urodzeń. Wymaga klucza witryny lub klucza API."
 
 #: blocks/astrology-section/block.json
 msgctxt "block title"
@@ -7614,7 +7626,7 @@ msgstr "human design"
 #: blocks/bodygraph/block.json
 msgctxt "block keyword"
 msgid "bodygraph"
-msgstr "bodygraph"
+msgstr "bodygraf"
 
 #: blocks/bodygraph/block.json blocks/harmonics/block.json
 #: blocks/kundli/block.json blocks/mini-chart/block.json
@@ -7693,7 +7705,7 @@ msgstr "Macierz zgodności znaków (AstroWay)"
 #: blocks/compatibility-matrix/block.json
 msgctxt "block keyword"
 msgid "matrix"
-msgstr "matryca"
+msgstr "macierz"
 
 #: blocks/compatibility-matrix/block.json
 #: blocks/zodiac-compatibility/block.json
@@ -7706,9 +7718,7 @@ msgctxt "block description"
 msgid ""
 "How each pair of zodiac signs stands to each other, or one sign against the "
 "rest."
-msgstr ""
-"Jak każda para znaków zodiaku stoi wobec siebie, albo jeden znak wobec "
-"reszty."
+msgstr "Relacja każdej pary znaków zodiaku albo jednego znaku z pozostałymi."
 
 #: blocks/daily-horoscope/block.json
 msgctxt "block title"
@@ -7734,7 +7744,7 @@ msgstr "Tekst horoskopu dziennego dla znaku zodiaku."
 #: blocks/daily-tarot/block.json
 msgctxt "block title"
 msgid "Tarot Card of the Day (AstroWay)"
-msgstr "Karta tarota dnia (AstroWay)"
+msgstr "Tarotowa karta dnia (AstroWay)"
 
 #: blocks/daily-tarot/block.json blocks/tarot-spread/block.json
 msgctxt "block keyword"
@@ -7754,17 +7764,17 @@ msgstr "Jedna karta tarota na dzień, z interpretacją."
 #: blocks/dasha/block.json
 msgctxt "block title"
 msgid "Vimshottari Dasha (AstroWay)"
-msgstr "Vimshottari Dasha (AstroWay)"
+msgstr "Dasza Wimszottari (AstroWay)"
 
 #: blocks/dasha/block.json
 msgctxt "block keyword"
 msgid "dasha"
-msgstr "dasha"
+msgstr "dasza"
 
 #: blocks/dasha/block.json
 msgctxt "block keyword"
 msgid "vimshottari"
-msgstr "vimshottari"
+msgstr "wimszottari"
 
 #: blocks/dasha/block.json blocks/kundli/block.json blocks/navamsa/block.json
 msgctxt "block keyword"
@@ -7778,9 +7788,9 @@ msgid ""
 "drawn into the page; timeline adds all nine mahadashas. Needs a site key or "
 "an API key."
 msgstr ""
-"Bieżąca Vimshottari mahadasha i antardasha z dziewięcioma podokresami, "
-"rysowane na stronie; timeline dodaje wszystkie dziewięć mahadash. Wymaga "
-"klucza strony lub klucza API."
+"Bieżąca mahadasza i antardasza Wimszottari z dziewięcioma podokresami, "
+"rysowane na stronie; timeline dodaje wszystkie dziewięć mahadasz. Wymaga "
+"klucza witryny lub klucza API."
 
 #: blocks/davison/block.json
 msgctxt "block title"
@@ -7809,9 +7819,9 @@ msgid ""
 " place. Without dates it asks the visitor for both. Needs a site key or an "
 "API key."
 msgstr ""
-"Jeden horoskop dla pary, postawiony na punkt środkowy między dwoma "
-"urodzeniami w czasie i miejscu. Bez dat pyta odwiedzającego o obie. Wymaga "
-"klucza witryny lub klucza API."
+"Jeden horoskop dla pary, obliczony dla punktu środkowego w czasie i "
+"przestrzeni między dwoma urodzeniami. Bez dat pyta odwiedzającego o obie. "
+"Wymaga klucza witryny lub klucza API."
 
 #: blocks/doshas/block.json
 msgctxt "block title"
@@ -7880,8 +7890,8 @@ msgid ""
 "Natal planets in conjunction with 36 bright fixed stars, within a degree, "
 "drawn into the page. Needs an API key."
 msgstr ""
-"Planety natalne w koniunkcji z 36 jasnymi gwiazdami stałymi, o orbisie do "
-"jednego stopnia, wstawione na stronę. Wymaga klucza API."
+"Planety urodzeniowe w koniunkcji z 36 jasnymi gwiazdami stałymi, z orbem do "
+"jednego stopnia, rysowane na stronie. Wymaga klucza API."
 
 #: blocks/gemstones/block.json
 msgctxt "block title"
@@ -7910,19 +7920,19 @@ msgid ""
 "and weight, and the stones it advises against. Without a date it asks the "
 "visitor for the birth. Needs a site key or an API key."
 msgstr ""
-"Kamienie życia, szczęścia i wspierające dla horoskopu z dniem, palcem, "
-"metalem i wagą oraz kamienie, których należy unikać. Bez daty pyta "
+"Kamień życia, kamień szczęścia i kamień dobroczynny dla horoskopu z dniem, "
+"palcem, metalem i wagą oraz kamienie, których należy unikać. Bez daty pyta "
 "odwiedzającego o dane urodzenia. Wymaga klucza witryny lub klucza API."
 
 #: blocks/harmonics/block.json
 msgctxt "block title"
 msgid "Harmonic Chart (AstroWay)"
-msgstr "Wykres harmoniczny (AstroWay)"
+msgstr "Horoskop harmoniczny (AstroWay)"
 
 #: blocks/harmonics/block.json
 msgctxt "block keyword"
 msgid "harmonics"
-msgstr "harmoniki"
+msgstr "harmoniczne"
 
 #: blocks/harmonics/block.json
 msgctxt "block keyword"
@@ -7940,8 +7950,8 @@ msgid ""
 "A harmonic chart (H2 to H180, H5 by default) on the natal wheel with its "
 "planets, drawn into the page. Needs an API key."
 msgstr ""
-"Harmoniczny wykres (od H2 do H180, domyślnie H5) na kole natalnym z "
-"planetami, rysowany na stronie. Wymaga klucza API."
+"Horoskop harmoniczny (od H2 do H180, domyślnie H5) na kole horoskopu "
+"urodzeniowego z planetami, rysowany na stronie. Wymaga klucza API."
 
 #: blocks/kundli/block.json
 msgctxt "block title"
@@ -8027,8 +8037,8 @@ msgid ""
 "The natal wheel drawn small, for a sidebar, served by api.astroway.info as a"
 " responsive iframe."
 msgstr ""
-"Małe koło urodzeniowe do paska bocznego, dostarczane przez api.astroway.info"
-" jako responsywny iframe."
+"Małe koło horoskopu urodzeniowego do panelu bocznego, dostarczane przez "
+"api.astroway.info jako responsywny iframe."
 
 #: blocks/monthly-forecast/block.json
 msgctxt "block title"
@@ -8179,8 +8189,8 @@ msgid ""
 "The Navamsa (D9) divisional chart: Lagna and grahas by sign and house, drawn"
 " into the page. Needs a site key or an API key."
 msgstr ""
-"Podziałowy wykres Navamsa (D9): Lagna i grahas według znaku i domu, rysowany"
-" na stronie. Wymaga klucza witryny lub klucza API."
+"Horoskop podziałowy Navamsa (D9): Lagna i grahy według znaku i domu, "
+"rysowany na stronie. Wymaga klucza witryny lub klucza API."
 
 #: blocks/numerology/block.json
 msgctxt "block title"
@@ -8195,7 +8205,7 @@ msgstr "numerologia"
 #: blocks/numerology/block.json
 msgctxt "block keyword"
 msgid "life path"
-msgstr "ścieżka życia"
+msgstr "droga życia"
 
 #: blocks/numerology/block.json
 msgctxt "block keyword"
@@ -8208,9 +8218,8 @@ msgid ""
 "Numerology core numbers (Life Path, Expression, Soul Urge, Personality) "
 "served by api.astroway.info as a responsive iframe."
 msgstr ""
-"Podstawowe liczby numerologiczne (ścieżka życia, ekspresja, pragnienie "
-"duszy, osobowość) dostarczane przez api.astroway.info jako responsywny "
-"iframe."
+"Podstawowe liczby numerologiczne (droga życia, ekspresja, dusza, osobowość) "
+"dostarczane przez api.astroway.info jako responsywny iframe."
 
 #: blocks/panchang/block.json
 msgctxt "block title"
@@ -8225,7 +8234,7 @@ msgstr "tithi"
 #: blocks/panchang/block.json
 msgctxt "block keyword"
 msgid "nakshatra"
-msgstr "nakshatra"
+msgstr "nakszatra"
 
 #: blocks/panchang/block.json
 msgctxt "block description"
@@ -8233,8 +8242,9 @@ msgid ""
 "Daily Panchang (tithi, nakshatra, yoga, karana, vara, rahu-kaal) for a date "
 "and location, served by api.astroway.info as a responsive iframe."
 msgstr ""
-"Codzienny panchang (tithi, nakshatra, joga, karana, vara, rahu kaal) dla "
-"daty i miejsca, dostarczany przez api.astroway.info jako responsywny iframe."
+"Dzienny panchang (tithi, nakszatra, joga, karana, vara, rahu kaal) dla "
+"podanej daty i miejsca, dostarczany przez api.astroway.info jako responsywny"
+" iframe."
 
 #: blocks/planet-of-day/block.json
 msgctxt "block title"
@@ -8293,7 +8303,7 @@ msgstr "progresje"
 #: blocks/progressions/block.json
 msgctxt "block keyword"
 msgid "progressed"
-msgstr "przesunięte"
+msgstr "progresywny"
 
 #: blocks/progressions/block.json
 msgctxt "block keyword"
@@ -8306,8 +8316,8 @@ msgid ""
 "The secondary progressed chart for today or a set date: progressed Sun, Moon"
 " and Ascendant, planets and aspects, drawn into the page. Needs an API key."
 msgstr ""
-"Wtórny wykres progresji dla dzisiaj lub wybranej daty: przesunięte Słońce, "
-"Księżyc i Ascendent, planety i aspekty, rysowany na stronie. Wymaga klucza "
+"Horoskop progresji wtórnych na dziś lub wybraną datę: progresywne Słońce, "
+"Księżyc i ascendent, planety i aspekty, rysowany na stronie. Wymaga klucza "
 "API."
 
 #: blocks/retrograde/block.json
@@ -8328,7 +8338,7 @@ msgstr "merkury"
 #: blocks/retrograde/block.json
 msgctxt "block description"
 msgid "Whether one planet is retrograde right now, and when that changes."
-msgstr "Czy jedna planeta jest teraz w retrogradacji i kiedy to się zmieni."
+msgstr "Czy dana planeta jest teraz w retrogradacji i kiedy to się zmieni."
 
 #: blocks/retrogrades/block.json
 msgctxt "block title"
@@ -8398,8 +8408,8 @@ msgid ""
 "key or an API key."
 msgstr ""
 "Czy teraz trwa siedem i pół roku Saturna nad urodzeniowym Księżycem i która "
-"faza. Bez daty pyta odwiedzającego o dane urodzenia. Wymaga klucza witryny "
-"lub klucza API."
+"to faza. Bez daty pyta odwiedzającego o dane urodzenia. Wymaga klucza "
+"witryny lub klucza API."
 
 #: blocks/solar-return/block.json
 msgctxt "block title"
@@ -8453,14 +8463,14 @@ msgid ""
 "Compatibility score and the cross-aspects behind it for two birth charts, "
 "rendered into the page by api.astroway.info. No key needed."
 msgstr ""
-"Wynik zgodności i stojące za nim aspekty krzyżowe dla dwóch horoskopów "
-"urodzeniowych, wstawiane do strony przez api.astroway.info. Klucz nie jest "
+"Wynik zgodności i aspekty między dwoma horoskopami urodzeniowymi, na których"
+" się opiera, wstawiane do strony przez api.astroway.info. Klucz nie jest "
 "potrzebny."
 
 #: blocks/tarot-spread/block.json
 msgctxt "block title"
 msgid "Tarot Spread of the Day (AstroWay)"
-msgstr "Rozkład tarota dnia (AstroWay)"
+msgstr "Tarotowy rozkład dnia (AstroWay)"
 
 #: blocks/tarot-spread/block.json
 msgctxt "block keyword"
@@ -8479,7 +8489,8 @@ msgid ""
 "read in its position. A visitor can draw again."
 msgstr ""
 "Trzy karty lub Krzyż celtycki, losowane raz dziennie dla tej witryny; każda "
-"karta odczytana na swojej pozycji. Odwiedzający może losować ponownie."
+"karta jest interpretowana na swojej pozycji. Odwiedzający może losować "
+"ponownie."
 
 #: blocks/transit-timeline/block.json
 msgctxt "block title"
@@ -8521,7 +8532,7 @@ msgid ""
 "Snapshot of the transiting planets' signs and degrees for a date, served by "
 "api.astroway.info as a responsive iframe."
 msgstr ""
-"Znaki i stopnie planet tranzytujących dla daty, dostarczane przez "
+"Znaki i stopnie planet tranzytujących w podanym dniu, dostarczane przez "
 "api.astroway.info jako responsywny iframe."
 
 #: blocks/weekly-horoscope/block.json
@@ -8556,7 +8567,7 @@ msgstr "roczny"
 #: blocks/yearly-horoscope/block.json
 msgctxt "block description"
 msgid "The year ahead for one zodiac sign."
-msgstr "Rok przed nami dla jednego znaku zodiaku."
+msgstr "Nadchodzący rok dla jednego znaku zodiaku."
 
 #: blocks/zodiac-compatibility/block.json
 msgctxt "block title"
@@ -8566,7 +8577,7 @@ msgstr "Zgodność znaków zodiaku (AstroWay)"
 #: blocks/zodiac-compatibility/block.json
 msgctxt "block description"
 msgid "How two zodiac signs read together."
-msgstr "Jak dwa znaki zodiaku czytają się razem."
+msgstr "Jak dwa znaki zodiaku do siebie pasują."
 
 #~ msgid ""
 #~ "North-Indian D1 chart. Loads in a frame: there is no page-side template for "

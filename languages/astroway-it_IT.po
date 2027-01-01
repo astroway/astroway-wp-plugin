@@ -6345,9 +6345,11 @@ msgstr "Chiave API impostata"
 msgid "Last update check"
 msgstr "Ultimo controllo degli aggiornamenti"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "fa"
+#, php-format
+msgid "%s ago"
+msgstr "%s fa"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"

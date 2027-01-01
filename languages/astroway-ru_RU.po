@@ -6295,9 +6295,11 @@ msgstr "Ключ API задан"
 msgid "Last update check"
 msgstr "Последняя проверка обновлений"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "тому назад"
+#, php-format
+msgid "%s ago"
+msgstr "%s назад"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"
@@ -6421,11 +6423,11 @@ msgstr "Время рождения в формате ЧЧ:ММ (24-часово
 
 #: includes/views/partials/shortcode-cards.php:24
 msgid "WGS-84 latitude (e.g. 50.45)."
-msgstr "Широта WGS-84 (например, 50,45)."
+msgstr "Широта WGS-84 (например, 50.45)."
 
 #: includes/views/partials/shortcode-cards.php:25
 msgid "WGS-84 longitude (e.g. 30.52)."
-msgstr "Долгота WGS-84 (например, 30,52)."
+msgstr "Долгота WGS-84 (например, 30.52)."
 
 #: includes/views/partials/shortcode-cards.php:26
 #: includes/views/partials/shortcode-cards.php:115
@@ -6466,8 +6468,8 @@ msgid ""
 "One of: aries, taurus, gemini, cancer, leo, virgo, libra, scorpio, "
 "sagittarius, capricorn, aquarius, pisces."
 msgstr ""
-"Один из: овен, телец, близнецы, рак, лев, дева, весы, скорпион, стрелец, "
-"козерог, водолей, рыбы."
+"Один из: aries, taurus, gemini, cancer, leo, virgo, libra, scorpio, "
+"sagittarius, capricorn, aquarius, pisces."
 
 #: includes/views/partials/shortcode-cards.php:39
 #: includes/views/partials/shortcode-cards.php:51

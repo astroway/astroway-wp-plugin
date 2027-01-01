@@ -54,7 +54,8 @@ $astroway_cb_last_check = $astroway_cb_status['last_check'];
 				<strong><?php esc_html_e( 'Last update check', 'astroway' ); ?>:</strong>
 				<?php
 				if ( $astroway_cb_last_check ) {
-					echo esc_html( human_time_diff( $astroway_cb_last_check, time() ) ) . ' ' . esc_html__( 'ago', 'astroway' );
+					/* translators: %s is a time span such as 5 minutes */
+					echo esc_html( sprintf( __( '%s ago', 'astroway' ), human_time_diff( $astroway_cb_last_check, time() ) ) );
 				} else {
 					esc_html_e( 'not yet', 'astroway' );
 				}

@@ -4,7 +4,7 @@ Tags: astrology, horoscope, human design, natal chart, tarot
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.0.5
+Stable tag: 3.0.6
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -225,6 +225,12 @@ This plugin stores the following on the WordPress site:
 **This plugin does not set any cookies on visitor browsers, does not use third-party tracking, and does not transmit visitor data to anyone other than api.astroway.info and, for the city search, app.astroway.info (see External services above). Tarot card pictures are loaded by the visitor's browser from cdn.astroway.info.**
 
 == Changelog ==
+
+= 3.0.6 =
+* German and Polish translations proofread in full: informal address in German, one term for one thing, plainer wording
+* Fix: in nine languages the hints showed translated or comma-separated values, such as 50,45 or a sign name, where a shortcode needs 50.45 or aries; they now show what the shortcode takes
+* The time of the last update check reads correctly in every language
+* Fix: the buttons of the welcome notice wrap on a phone instead of running off the screen
 
 = 3.0.5 =
 * Links to the support forum and to reviews in the Plugins list, and the Support link in the plugin's sidebar opens the forum

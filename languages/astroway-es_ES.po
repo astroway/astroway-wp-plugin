@@ -6335,9 +6335,11 @@ msgstr "Clave API definida"
 msgid "Last update check"
 msgstr "Última comprobación de actualizaciones"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "hace"
+#, php-format
+msgid "%s ago"
+msgstr "hace %s"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"
@@ -6507,8 +6509,8 @@ msgid ""
 "One of: aries, taurus, gemini, cancer, leo, virgo, libra, scorpio, "
 "sagittarius, capricorn, aquarius, pisces."
 msgstr ""
-"Uno de: aries, tauro, geminis, cancer, leo, virgo, libra, escorpio, "
-"sagitario, capricornio, acuario, piscis."
+"Uno de: aries, taurus, gemini, cancer, leo, virgo, libra, scorpio, "
+"sagittarius, capricorn, aquarius, pisces."
 
 #: includes/views/partials/shortcode-cards.php:39
 #: includes/views/partials/shortcode-cards.php:51

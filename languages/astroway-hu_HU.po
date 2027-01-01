@@ -6329,9 +6329,11 @@ msgstr "API-kulcs megadva"
 msgid "Last update check"
 msgstr "Utolsó frissítés ellenőrzése"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "ezelőtt"
+#, php-format
+msgid "%s ago"
+msgstr "%s ezelőtt"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"
@@ -6456,11 +6458,11 @@ msgstr "Születési idő HH:MM (24 órás)."
 
 #: includes/views/partials/shortcode-cards.php:24
 msgid "WGS-84 latitude (e.g. 50.45)."
-msgstr "WGS-84 szélesség (pl. 50,45)."
+msgstr "WGS-84 szélesség (pl. 50.45)."
 
 #: includes/views/partials/shortcode-cards.php:25
 msgid "WGS-84 longitude (e.g. 30.52)."
-msgstr "WGS-84 hosszúság (pl. 30,52)."
+msgstr "WGS-84 hosszúság (pl. 30.52)."
 
 #: includes/views/partials/shortcode-cards.php:26
 #: includes/views/partials/shortcode-cards.php:115
@@ -7248,8 +7250,8 @@ msgid ""
 "Needs a site key or an API key."
 msgstr ""
 "A jelenlegi mahadasha és antardasha, valamint a mahadasha kilenc "
-"antardashája; a „timeline=1” beállítás mind a kilenc mahadashát hozzáadja. "
-"Az oldalra rajzolva. Webhelykulcsra vagy API-kulcsra van szükség."
+"antardashája; a timeline=\"1\" beállítás mind a kilenc mahadashát hozzáadja."
+" Az oldalra rajzolva. Webhelykulcsra vagy API-kulcsra van szükség."
 
 #: includes/views/partials/shortcode-cards.php:448
 msgid "1 to list all nine mahadashas from birth."

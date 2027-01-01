@@ -6056,9 +6056,11 @@ msgstr "API キー設定済み"
 msgid "Last update check"
 msgstr "最終更新確認"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "前"
+#, php-format
+msgid "%s ago"
+msgstr "%s前"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"
@@ -6895,7 +6897,7 @@ msgid ""
 "mahadasha; timeline=\"1\" adds all nine mahadashas. Drawn into the page. "
 "Needs a site key or an API key."
 msgstr ""
-"現在のマハーダーシャとアンターダーシャ、マハーダーシャの9つのアンターダーシャを表示します。timeline=\\\"1\\\" "
+"現在のマハーダーシャとアンターダーシャ、マハーダーシャの9つのアンターダーシャを表示します。timeline=\"1\" "
 "を設定すると全9つのマハーダーシャが追加されます。ページに描画されます。サイトキーまたは API キーが必要です。"
 
 #: includes/views/partials/shortcode-cards.php:448

@@ -6061,9 +6061,11 @@ msgstr "API 키 설정됨"
 msgid "Last update check"
 msgstr "마지막 업데이트 확인"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "전"
+#, php-format
+msgid "%s ago"
+msgstr "%s 전"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"

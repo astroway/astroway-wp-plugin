@@ -558,7 +558,7 @@ class Plugin {
 				.astroway-activation-notice .awn-btn-secondary{background:transparent;color:#b88419;border-color:#d9d3c2}
 				.astroway-activation-notice .awn-btn-secondary:hover{border-color:#f0b429;color:#b88419}
 				.astroway-activation-notice .awn-btn:focus{box-shadow:0 0 0 2px rgba(240,180,41,.4);outline:none}
-				@media (max-width:782px){.astroway-activation-notice{flex-wrap:wrap}.astroway-activation-notice .awn-actions{margin-right:30px;width:100%;margin-top:6px}}
+				@media (max-width:782px){.astroway-activation-notice{flex-wrap:wrap}.astroway-activation-notice .awn-actions{flex-wrap:wrap;margin-right:0;width:100%;margin-top:6px}}
 			</style>
 			<div class="awn-mark"><?php echo $star_svg; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG markup ?></div>
 			<div class="awn-text">

@@ -769,7 +769,7 @@ msgstr "Zeměpisná šířka"
 
 #: includes/class-form.php:718
 msgid "North positive, e.g. 50.45"
-msgstr "Severní kladná hodnota, např. 50,45"
+msgstr "Severní kladná hodnota, např. 50.45"
 
 #: includes/class-form.php:725
 msgid "Longitude"
@@ -777,7 +777,7 @@ msgstr "Zeměp.délka"
 
 #: includes/class-form.php:728
 msgid "East positive, e.g. 30.52"
-msgstr "Východní kladná hodnota, např. 30,52"
+msgstr "Východní kladná hodnota, např. 30.52"
 
 #: includes/class-form.php:746
 msgid ""
@@ -4959,7 +4959,7 @@ msgstr "Jméno osoby (nepovinné)"
 
 #: includes/class-widget-manifest.php:156
 msgid "Timezone (Europe/Kyiv or +03:00)"
-msgstr "Časové pásmo (Evropa/Kyjev nebo +03:00)"
+msgstr "Časové pásmo (Europe/Kyiv nebo +03:00)"
 
 #: includes/class-widget-manifest.php:186
 msgid "Return place: latitude (blank for the place of birth)"
@@ -6300,9 +6300,11 @@ msgstr "Sada klíčů API"
 msgid "Last update check"
 msgstr "Poslední kontrola aktualizace"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "zpět"
+#, php-format
+msgid "%s ago"
+msgstr "%s zpět"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"
@@ -6427,11 +6429,11 @@ msgstr "Čas narození ve formátu HH:MM (24hodinový)."
 
 #: includes/views/partials/shortcode-cards.php:24
 msgid "WGS-84 latitude (e.g. 50.45)."
-msgstr "Zeměpisná šířka WGS-84 (např. 50,45)."
+msgstr "Zeměpisná šířka WGS-84 (např. 50.45)."
 
 #: includes/views/partials/shortcode-cards.php:25
 msgid "WGS-84 longitude (e.g. 30.52)."
-msgstr "Zeměpisná délka WGS-84 (např. 30,52)."
+msgstr "Zeměpisná délka WGS-84 (např. 30.52)."
 
 #: includes/views/partials/shortcode-cards.php:26
 #: includes/views/partials/shortcode-cards.php:115
@@ -7216,8 +7218,8 @@ msgid ""
 "Needs a site key or an API key."
 msgstr ""
 "Aktuální mahadaša a antardaša, včetně devíti antardaš mahadaše; parametr "
-"„timeline=1“ přidá všech devět mahadaš. Zobrazeno přímo na stránce. Vyžaduje"
-" klíč webu nebo klíč API."
+"timeline=\"1\" přidá všech devět mahadaš. Zobrazeno přímo na stránce. "
+"Vyžaduje klíč webu nebo klíč API."
 
 #: includes/views/partials/shortcode-cards.php:448
 msgid "1 to list all nine mahadashas from birth."

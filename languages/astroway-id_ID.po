@@ -6326,9 +6326,11 @@ msgstr "Kunci API ditetapkan"
 msgid "Last update check"
 msgstr "Pemeriksaan pembaruan terakhir"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "sebelumnya"
+#, php-format
+msgid "%s ago"
+msgstr "%s yang lalu"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"

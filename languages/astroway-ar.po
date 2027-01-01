@@ -6232,9 +6232,11 @@ msgstr "تم تعيين مفتاح API"
 msgid "Last update check"
 msgstr "آخر فحص للتحديثات"
 
+#. translators: %s is a time span such as 5 minutes
 #: includes/views/partials/admin-channel-b-status.php:57
-msgid "ago"
-msgstr "منذ"
+#, php-format
+msgid "%s ago"
+msgstr "منذ %s"
 
 #: includes/views/partials/admin-channel-b-status.php:59
 msgid "not yet"
